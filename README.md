@@ -37,9 +37,35 @@ Although originally designed for Kingmaker, the system can also be adapted to ot
 
 ## Read the Rules
 
-The formatted version of Governance Rules will be available through Scribe.
+The complete Governance Rules are freely available through this repository.
 
-GitHub serves as the central repository for the rules source, version history, feedback, and collaborative development.
+### Versions and Downloads
+
+- [Official Releases](https://github.com/waldhengst/pf2e-governance-rules/releases) — Published versions recommended for use in ongoing campaigns.
+- [Development Version](rules/governance-rules.txt) — The latest rules source, which may contain changes not yet included in an official release.
+- [Changelog](CHANGELOG.md) — Version history and documentation of notable changes.
+
+### Formatted Reading Version
+
+The rules source uses Scribe-specific syntax, which extends standard Markdown and includes a custom visual theme.
+
+For the intended reading experience, we recommend [Scribe](https://scribe.pf2.tools/), a third-party document formatting tool for Pathfinder Second Edition.
+
+To display the formatted rules:
+
+1. Download the rules source from an official release or open the development version.
+2. Copy the complete source text. When viewing the file on GitHub, use the Raw view.
+3. Open Scribe.
+4. Paste the source text into a new document.
+5. Read the formatted rules or customize them for your own campaign.
+
+You can also use Scribe's print functionality to create a PDF for personal use.
+
+The custom theme is included in the rules source and does not require separate installation.
+
+Scribe is an optional, independent third-party tool. Its use is subject to its own terms and policies. Governance Rules does not maintain a publicly hosted Scribe document.
+
+GitHub is the authoritative source for the rules, version history, licensing information, and collaborative development.
 
 ## Community & Contributions
 
@@ -89,6 +115,7 @@ Governance Rules is an independently developed, unofficial, non-commercial proje
 - Original game mechanics and associated rules text are licensed under the **ORC License**.
 - Original custom CSS code is licensed under the **MIT License**.
 - Protected Paizo intellectual property is used under the **Paizo Community Use Policy**.
+- The adapted Contributor Covenant Code of Conduct is licensed under **CC BY-SA 4.0**.
 
 For detailed licensing information, attribution, and third-party credits, please refer to:
 

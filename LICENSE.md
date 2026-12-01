@@ -39,7 +39,7 @@ The project's [Code of Conduct](CODE_OF_CONDUCT.md) is adapted from Contributor 
 
 The adapted Code of Conduct is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Modifications include project-specific reporting instructions.
+Modifications include project-specific reporting instructions and clarification of the maintainer's moderation responsibilities.
 
 This license applies exclusively to the Code of Conduct and does not affect the licensing of the remaining project content.
 

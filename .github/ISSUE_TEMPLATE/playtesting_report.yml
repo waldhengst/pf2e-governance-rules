@@ -1,0 +1,202 @@
+
+name: Playtesting Report
+description: Share practical experiences from using Governance Rules in a campaign.
+title: "[Playtesting]: "
+labels: ["playtesting"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for playtesting Governance Rules!
+
+        Both positive and negative experiences are valuable. Your feedback helps us understand how the rules work in actual campaigns.
+
+        You do not need to complete every field or provide detailed statistics.
+
+        Please avoid sharing personal information about your players without their permission. Clearly identify any campaign spoilers.
+
+  - type: input
+    id: version
+    attributes:
+      label: Rules Version
+      description: Which version of Governance Rules are you using?
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: campaign
+    attributes:
+      label: Campaign
+      description: In what type of campaign are you using Governance Rules?
+      options:
+        - Kingmaker Adventure Path
+        - Another published adventure or campaign
+        - Homebrew campaign
+        - Standalone playtesting scenario
+        - Other
+    validations:
+      required: false
+
+  - type: dropdown
+    id: perspective
+    attributes:
+      label: Perspective
+      description: From whose perspective are you providing feedback?
+      options:
+        - Game Master
+        - Player
+        - Game Master and players
+        - Other
+    validations:
+      required: false
+
+  - type: input
+    id: party_size
+    attributes:
+      label: Party Size
+      description: How many player characters are involved?
+      placeholder: "e.g. 4"
+    validations:
+      required: false
+
+  - type: input
+    id: party_level
+    attributes:
+      label: Party Level
+      description: Specify the party level or level range during playtesting.
+      placeholder: "e.g. 5-10"
+    validations:
+      required: false
+
+  - type: input
+    id: capital_level
+    attributes:
+      label: Capital Level
+      description: Specify the Capital Level or level range during playtesting.
+      placeholder: "e.g. 1-6 or Foundation phase"
+    validations:
+      required: false
+
+  - type: input
+    id: duration
+    attributes:
+      label: Playtesting Duration
+      description: For how many in-game months or Council Sessions have you used Governance Rules?
+      placeholder: "e.g. 12 in-game months"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: mechanics
+    attributes:
+      label: Mechanics Tested
+      description: Which parts of Governance Rules have you used?
+      multiple: true
+      options:
+        - Foundation Projects
+        - Council and Offices
+        - Downtime Actions and Activities
+        - Upkeep and Coverage
+        - Revenue and Treasury
+        - Military Supply and Maintenance
+        - Unrest and Recovery
+        - Capital Level and Progression
+        - Facility Construction and Upgrades
+        - Facility Dependencies
+        - Facility Perks
+        - Trade Projects
+        - Benefits
+        - Realm Expansion
+        - Overall System
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: session_duration
+    attributes:
+      label: Council Session Duration
+      description: Approximately how much real-world time does a typical Council Session take, including Downtime Activities?
+      options:
+        - Less than 15 minutes
+        - 15-30 minutes
+        - 30-60 minutes
+        - 60-90 minutes
+        - More than 90 minutes
+        - Varies significantly
+        - Not applicable
+    validations:
+      required: false
+
+  - type: dropdown
+    id: bookkeeping
+    attributes:
+      label: Bookkeeping and Administrative Effort
+      description: How manageable is the administrative effort involved?
+      options:
+        - Very low
+        - Low
+        - Moderate
+        - High
+        - Excessive
+        - Not applicable
+    validations:
+      required: false
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: Overall Experience
+      description: Describe your overall experience with Governance Rules.
+    validations:
+      required: true
+
+  - type: textarea
+    id: positives
+    attributes:
+      label: What Worked Well?
+      description: Which mechanics, activities, or aspects of the system contributed positively to your campaign?
+    validations:
+      required: false
+
+  - type: textarea
+    id: challenges
+    attributes:
+      label: What Did Not Work Well?
+      description: Which mechanics caused difficulties, confusion, frustration, or unnecessary effort?
+    validations:
+      required: false
+
+  - type: textarea
+    id: engagement
+    attributes:
+      label: Player Engagement
+      description: How did the players engage with governance, council responsibilities, and capital development? Did their decisions feel meaningful?
+    validations:
+      required: false
+
+  - type: textarea
+    id: house_rules
+    attributes:
+      label: House Rules and Adjustments
+      description: Have you modified, simplified, expanded, or omitted any of the existing rules? If so, explain what you changed and why.
+    validations:
+      required: false
+
+  - type: textarea
+    id: improvements
+    attributes:
+      label: Suggestions for Improvement
+      description: Based on your experiences, what would you like to see changed or improved?
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Include any relevant examples, observations, campaign circumstances, or supporting material.
+    validations:
+      required: false

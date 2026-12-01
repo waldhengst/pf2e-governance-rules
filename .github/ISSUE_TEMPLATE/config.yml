@@ -1,0 +1,11 @@
+
+blank_issues_enabled: true
+
+contact_links:
+  - name: Contribution Guidelines
+    url: https://github.com/waldhengst/pf2e-governance-rules/blob/main/CONTRIBUTING.md
+    about: Learn how to contribute to Governance Rules, submit feedback, and propose changes.
+
+  - name: Private Contact
+    url: https://www.reddit.com/user/waldhengst/
+    about: Contact the maintainer privately for sensitive matters or inquiries unsuitable for public GitHub Issues.

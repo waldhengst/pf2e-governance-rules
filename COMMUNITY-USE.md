@@ -57,12 +57,16 @@ Paizo, the Paizo golem logo, Pathfinder, the Pathfinder logo, Pathfinder Society
 
 **Author and Maintainer:** waldhengst
 
-For questions, feedback, bug reports, and suggestions, please use the project's GitHub Issues.
+For general discussions, questions, and community exchange, please use the project's GitHub Discussions.
+
+For bug reports, concrete proposals, and structured feedback, please use GitHub Issues.
 
 For private inquiries, please contact the maintainer via Reddit.
 
-- [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues)
-- [Reddit](https://www.reddit.com/user/waldhengst/)
+* [GitHub Repository](https://github.com/waldhengst/pf2e-governance-rules)
+* [GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions)
+* [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues)
+* [Reddit](https://www.reddit.com/user/waldhengst/)
 
 ## Related Documents
 

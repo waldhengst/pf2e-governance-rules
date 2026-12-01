@@ -45,18 +45,38 @@ GitHub serves as the central repository for the rules source, version history, f
 
 Governance Rules is intended to evolve through community feedback, playtesting, and collaboration.
 
-Contributions are welcome, including:
+Everyone is welcome to participate, regardless of technical experience or familiarity with GitHub.
 
-- Playtesting reports and practical experiences
-- Balance feedback
-- Suggestions for new or improved mechanics
-- Clarifications and corrections
-- Editorial improvements
-- Technical and visual improvements
+### Discussions
 
-If you have feedback, encounter a problem, or would like to propose a change, please open an [Issue](https://github.com/waldhengst/pf2e-governance-rules/issues).
+Join our [GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions) to:
 
-Pull requests are also welcome. Substantial mechanical changes should preferably be discussed through an Issue before implementation.
+- Exchange ideas with other community members
+- Ask questions about the rules
+- Share campaign experiences
+- Discuss house rules and alternative mechanics
+- Collaboratively develop new concepts
+- Participate in community polls
+
+### Issues
+
+Use [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues) to submit:
+
+- Bug reports and rules inconsistencies
+- Concrete feature requests
+- Structured balance feedback
+- Playtesting reports
+- Editorial, accessibility, and technical improvements
+
+Ideas may be explored through Discussions before becoming concrete proposals in Issues. However, a prior discussion is not required to open an Issue.
+
+### Pull Requests
+
+Pull requests are welcome for direct contributions to the rules and project documentation.
+
+Substantial mechanical changes should preferably be discussed through Discussions or an Issue before implementation.
+
+For more information, please read the [Contribution Guidelines](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Project Status
 
@@ -80,8 +100,9 @@ For detailed licensing information, attribution, and third-party credits, please
 
 **Author and Maintainer:** waldhengst
 
-- [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues)
-- [Reddit](https://www.reddit.com/user/waldhengst/)
+- [GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions) — Community discussions and questions
+- [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues) — Structured feedback and proposals
+- [Reddit](https://www.reddit.com/user/waldhengst/) — Private inquiries
 
 ---
 

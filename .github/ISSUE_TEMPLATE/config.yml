@@ -2,6 +2,10 @@
 blank_issues_enabled: true
 
 contact_links:
+  - name: Community Discussions
+    url: https://github.com/waldhengst/pf2e-governance-rules/discussions
+    about: Ask questions, exchange ideas, share campaign experiences, and discuss house rules with the community.
+
   - name: Contribution Guidelines
     url: https://github.com/waldhengst/pf2e-governance-rules/blob/main/CONTRIBUTING.md
     about: Learn how to contribute to Governance Rules, submit feedback, and propose changes.

@@ -140,7 +140,11 @@ When editing the source:
 - Check affected tables, cross-references, and glossary entries.
 - Preserve copyright, attribution, and licensing notices.
 
-Where possible, preview changes in Scribe to ensure that the document renders correctly.
+Where possible, preview changes using [Scribe](https://scribe.pf2.tools/) to ensure that the document renders correctly.
+
+Scribe is an optional third-party formatting tool. Contributors do not need to publish or share their documents through Scribe.
+
+All official contributions and changes are managed through GitHub.
 
 ## Licensing and Intellectual Property
 
@@ -177,9 +181,15 @@ Acceptance of a contribution does not imply that every related suggestion will b
 
 Accepted changes are integrated into the `main` branch.
 
-Official releases are published periodically through GitHub Releases. The formatted Scribe version is updated alongside official releases.
+Official releases are published periodically through [GitHub Releases](https://github.com/waldhengst/pf2e-governance-rules/releases).
 
-The development version on GitHub may therefore contain changes that are not yet available in the published Scribe version.
+Each release provides a versioned copy of the complete rules source and corresponding release notes.
+
+The development version on GitHub may contain changes that are not yet included in an official release.
+
+Users can display any released version of Governance Rules using Scribe or another compatible formatting tool.
+
+GitHub remains the authoritative source for all official versions of Governance Rules. No separately maintained public Scribe document is provided.
 
 ## Community Conduct
 

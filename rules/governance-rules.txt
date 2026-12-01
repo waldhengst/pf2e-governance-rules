@@ -2115,8 +2115,8 @@ head(
 )
 
 #Current Version ((+Current Version))
-**Version 1.0**
+**Version 1.0.0**
 
 #Change Log ((+Change Log))
-**Version 1.0**
+**Version 1.0.0**
 * First public release.

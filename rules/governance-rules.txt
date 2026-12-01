@@ -1,0 +1,2122 @@
+
+reset
+
+fonts(
+Cinzel:wght@400;600;700
+)
+
+fonts(
+Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400
+)
+
+fonts(
+Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400
+)
+
+css (
+
+/*
+ * Governance Theme
+ * Copyright (c) 2026 waldhengst
+ * SPDX-License-Identifier: MIT
+ *
+ * The original custom CSS code is licensed under the MIT License.
+ * Full license text:
+ * https://github.com/waldhengst/pf2e-governance-rules/blob/main/LICENSE-MIT.txt
+ */
+
+
+/* ========================================
+   GOVERNANCE RULES — CUSTOM THEME
+   ======================================== */
+
+
+/* ========================================
+   1. PAGE AND BODY TEXT
+   ======================================== */
+
+.page {
+    background: #faf9f5 !important;
+    background-image: none !important;
+    color: #353c36;
+}
+
+.content {
+    font-family: 'Source Serif 4', Georgia, serif;
+    color: #353c36;
+}
+
+.content p,
+.content li {
+    line-height: 1.4;
+}
+
+.content p,
+.item p,
+.head p {
+    text-align: left;
+}
+
+
+/* ========================================
+   2. LINKS
+   ======================================== */
+
+.page a,
+.page a:link,
+.page a:visited {
+    color: #365747 !important;
+    text-decoration: underline !important;
+}
+
+.page a:hover,
+.page a:focus-visible {
+    color: #75613a !important;
+    text-decoration: underline !important;
+}
+
+.info a,
+.rules a,
+.note a {
+    color: #365747;
+}
+
+
+/* ========================================
+   3. RUNNING PAGE TITLE
+   ======================================== */
+
+.title h1 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #75613a;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #b19b69;
+    padding: 5px 10px;
+}
+
+
+/* ========================================
+   4. HEADING HIERARCHY
+   ======================================== */
+
+/* Shared heading properties */
+
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+    font-family: 'Source Sans 3', sans-serif;
+    text-transform: none;
+}
+
+.content h2,
+.content h3,
+.content h5,
+.content h6 {
+    font-variant: normal;
+}
+
+/* H1 — Main sections */
+
+.content h1 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 1.85em;
+    font-weight: 700;
+    color: #243e35;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+/* H2 — Major subsections */
+
+.content h2 {
+    font-size: 1.55em;
+    font-weight: 700;
+    color: #243e35;
+    line-height: 1.2;
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+/* H3 — Minor subsections */
+
+.content h3 {
+    font-size: 1.25em;
+    font-weight: 700;
+    color: #365747;
+    transform: none;
+    letter-spacing: normal;
+    margin-top: 14px;
+    margin-bottom: 5px;
+}
+
+/* H4 — Facilities and structured entries */
+
+.content h4 {
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #243e35;
+    background: #e5ebe3;
+    border: none;
+    border-left: 3px solid #365747;
+    border-radius: 0;
+    padding: 6px 10px;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+/* H5 and H6 — Table captions */
+
+.content h5,
+.content h6 {
+    font-size: 1.05em;
+    font-weight: 600;
+    color: #365747;
+    letter-spacing: normal;
+    margin-top: 14px;
+    margin-bottom: 4px;
+}
+
+
+/* ========================================
+   5. CHAPTER INTRODUCTIONS
+   ======================================== */
+
+.head {
+    background: transparent;
+    border: none;
+    color: #75613a;
+}
+
+.head h1 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 2.3em;
+    font-weight: 700;
+    color: #243e35;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.head p {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-style: italic;
+    color: #75613a;
+    line-height: 1.45;
+}
+
+.head hr {
+    background: #b19b69;
+    border: none;
+    height: 1px;
+}
+
+
+/* ========================================
+   6. INFORMATION AND RULES BOXES
+   ======================================== */
+
+/* Shared box properties */
+
+.info,
+.rules,
+.note {
+    font-family: 'Source Sans 3', sans-serif;
+    color: #353c36;
+    border: none;
+    border-radius: 0;
+    padding: 8px 12px;
+}
+
+/* Information boxes */
+
+.info {
+    background: #e5ebe3;
+    border-left: 3px solid #365747;
+}
+
+/* Rules boxes */
+
+.rules {
+    background: #edf0e9;
+    border-left: 3px solid #738570;
+}
+
+/* Notes */
+
+.note {
+    background: #f0ebdc;
+    border-left: 3px solid #b19b69;
+}
+
+/* Box headings */
+
+.info h1,
+.info h2,
+.info h3,
+.rules h1,
+.rules h2,
+.rules h3,
+.note h1,
+.note h2,
+.note h3 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 1.1em;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+
+/* ========================================
+   7. TABLES
+   ======================================== */
+
+.page table {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 1em;
+    line-height: 1.3;
+    border-collapse: collapse;
+}
+
+.page thead tr th {
+    background: #365747;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 5px 8px;
+}
+
+.page tbody tr:nth-child(odd) {
+    background: #e9eee7;
+}
+
+.page tbody tr:nth-child(even) {
+    background: #f5f6f1;
+}
+
+.page tbody td {
+    padding: 4px 8px;
+    border-bottom: 1px solid #dce2d8;
+    vertical-align: top;
+}
+
+
+/* ========================================
+   8. ACTIVITY BLOCKS
+   ======================================== */
+
+.item {
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+/* Shared heading properties */
+
+.item h1,
+.item h2,
+.item h3 {
+    font-family: 'Source Sans 3', sans-serif;
+    text-transform: none;
+    margin-bottom: 5px;
+}
+
+.item h2,
+.item h3 {
+    color: #365747;
+    margin-top: 16px;
+}
+
+/* H1 — Activity title */
+
+.item h1 {
+    font-size: 1.35em;
+    font-weight: 700;
+    color: #243e35;
+    margin-top: 12px;
+}
+
+/* H2 — Major subsections */
+
+.item h2 {
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+/* H3 — Minor subsections */
+
+.item h3 {
+    font-size: 1.15em;
+    font-weight: 700;
+}
+
+
+/* ========================================
+   9. TRAITS
+   ======================================== */
+
+.pf-trait {
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 600;
+    color: #243e35 !important;
+    background: #e5ebe3 !important;
+    border: 1px solid #aebdae !important;
+    border-radius: 4px;
+    text-transform: none;
+    padding: 2px 6px;
+}
+
+
+/* ========================================
+   10. MATHEMATICAL FORMULAS
+   ======================================== */
+
+.math {
+    background: #edf0e9;
+    border-top: 1px solid #b19b69;
+    border-bottom: 1px solid #b19b69;
+    padding: 8px;
+}
+
+
+/* ========================================
+   11. PAGE NUMBERS
+   ======================================== */
+
+pagenumbers
+
+)
+
+watermark(
+Created by waldhengst
+)
+
+title(
+Governance Rules
+)
+
+head(
+#Foreword ((Foreword))
+A capital is more than stone and ledger—it’s a promise made real.
+From rough palisades to marble halls, every choice shapes the lives within its walls.
+These rules invite you to watch a city awaken: its hopes, its frictions, and its triumphs.
+-
+)
+These rules model the governance of a capital city. You can use them to run the administration and expansion of a fortified stronghold, regional capital, or other seat of power.
+
+Originally designed for the [Kingmaker Adventure Path](https://2e.aonprd.com/Sources.aspx?ID=150), these rules can be used in any campaign featuring a developing capital.
+
+They work in any political system—feudal states, republics, theocracies, councils, or confederations—because they focus on governance, not sovereignty. These rules cover infrastructure, institutions, public services, and the decisions required to maintain and expand a functioning center of power.
+
+These rules intentionally keep realm management simple. They focus on the capital, while the wider realm grows primarily through the story.
+
+info(
+##System Overview
+* **Foundation** establishes the capital through a series of projects.
+* Once operational, resolve the **[Council Session](#session)** each month.
+* At the end of the Council Session, PCs spend **3 Downtime Actions** on **[Downtime Activities](#downtime)**.
+* Through **Development**, the capital expands with new facilities and other major projects.
+* A well-managed capital unlocks **Benefits**, while failures in governance increase **Unrest**.
+)
+
+=
+head(
+#I - Establishment ((I - Establishment))
+Before banners fly and markets hum, there is only mud, timber, and intent.
+You lay down roads, law, and authority—the quiet scaffolding beneath every legend.
+In these first months, the capital’s fate is decided in ink, sweat, and sleepless nights.
+-
+)
+
+When the PCs establish the capital of their region or realm, it becomes the center of administration, culture, defense, and trade. At first, the capital might be little more than a plan and a handful of holdings.
+
+Work in the capital happens in two phases: Foundation and Development. Foundation establishes the minimum framework required for a functioning city and government. Development expands the capital through districts, institutions, and services, allowing it to grow and specialize.
+
+#Foundation ((+Foundation))
+
+Before the capital can provide any benefits under these rules, the PCs must complete the Foundation process. The Foundation is complete only when all five Foundation Projects have been completed.
+
+note(
+**Operational** Once the Foundation is complete, the capital becomes operational and starts at [Capital Level](#capital-level) 1.
+)
+
+##Foundation Projects
+Foundation Projects establish the minimum civic framework required for a functioning capital, including basic infrastructure, a formal seat of government, appointed officials, and essential public services.
+
+Their listed costs abstract the hiring of labor and sourcing of materials. If a project requires multiple months, divide the total cost evenly across those months and pay that amount at the start of each month.
+
+Choose a Foundation Project and attempt the listed check. Other characters can [Aid](https://2e.aonprd.com/Actions.aspx?ID=2292) as normal.
+
+item(
+**Critical Success** The project proceeds with exceptional efficiency. Reduce either the total cost or the total construction time by 25%.
+
+**Success** The project proceeds as planned.
+
+**Failure** A minor complication increases either the total cost or the total construction time by 10%.
+
+**Critical Failure** A major complication disrupts the project. Increase the total cost and the total construction time by 25%.
+)
+
+#####Table: Foundation Projects
+| Project | Time | Cost |
+| :--- | :---: | ---: |
+| [Establish Administration](#establish-administration) | 1 month | 10 gp |
+| [Establish Civic Records and Law](#establish-civic-records-and-law) | 1 month | 15 gp |
+| [Establish Council](#establish-council) | 2 months | 25 gp |
+| [Establish Roads and Infrastructure](#establish-roads-and-infrastructure) | 2 months | 40 gp |
+| [Establish Seat of Government](#establish-seat-of-government) | 3 months | 60 gp |
+
+item(
+#Establish Administration ●●● ((++Establish Administration))
+-
+;downtime,concentrate
+
+**Check** Society DC 20 or Bureaucracy Lore DC 18
+-
+You establish the capital’s initial administrative structure. You define jurisdictional boundaries, appoint provisional authorities, establish chains of command, and set basic procedures for governance, record-keeping, labor coordination, and logistics.
+)
+
+item(
+#Establish Civic Records and Law ●● ((++Establish Civic Records and Law))
+-
+;downtime,concentrate,linguistic
+**Prerequisites** Establish Administration
+
+**Check** Society DC 20 or Legal Lore DC 18
+-
+You formalize laws, civic procedures, and record-keeping. You establish registries for property, citizenship, decrees, and legal rulings, ensuring consistent governance and accountability.
+)
+
+item(
+#Establish Council ●● ((++Establish Council))
+-
+;downtime,concentrate,linguistic
+**Prerequisites** Establish Administration
+
+**Check** Society DC 20 or Nobility Lore DC 18
+-
+You formally establish the capital’s council, defining its offices and assigning authority within the administrative structure.
+
+This project is complete once every office has been assigned to a PC or NPC (see [Offices](#offices)).
+)
+
+item(
+#Establish Roads and Infrastructure ●● ((++Establish Roads and Infrastructure))
+-
+;downtime,manipulate
+**Prerequisites** Establish Administration
+
+**Check** Crafting DC 20 or Engineering Lore DC 18
+-
+You clear, stabilize, and mark primary roads and routes within the capital. This establishes reliable paths for traffic, trade, and patrols, including basic drainage, signage, and maintenance procedures.
+)
+
+item(
+#Establish Seat of Government ●● ((++Establish Seat of Government))
+-
+;downtime,manipulate
+**Prerequisites** Establish Administration
+
+**Check** Crafting DC 20 or Architecture Lore DC 18
+-
+You establish a formal seat of government such as a council hall, palace, or administrative complex. This location serves as the center for governance, official proceedings, and public authority.
+)
+
+=
+head(
+#II - Governance ((II - Governance))
+When the council gathers, the city holds its breath.
+Words become decrees, budgets become battalions, and small failures grow teeth.
+Here, power is not a crown—it’s a routine, repeated until it becomes destiny.
+-
+)
+
+#Council ((+Council))
+The council is the capital’s central governing body. Through its offices, authority is delegated, institutions are overseen, and the routine decisions that sustain the city are carried out.
+
+##Offices ((++Offices))
+The council consists of the following offices.
+
+* **Ruler** — Holds ultimate executive authority and final decision-making power.
+* **Counselor** — Advises on internal affairs and civic matters.
+* **General** — Oversees armed forces and external defense.
+* **Emissary** — Manages diplomacy and foreign relations.
+* **Magister** — Oversees magical affairs and research.
+* **High Priest** — Oversees religious affairs and clergy.
+* **Spymaster** — Oversees intelligence and covert operations.
+* **Treasurer** — Manages taxation, budgets, and the Treasury.
+* **Viceroy** — Administers delegated authority beyond the capital.
+* **Warden** — Oversees law enforcement and internal security.
+
+Each office governs specific facilities within the capital, overseeing their operation and administration.
+
+Each office must be assigned to a PC or NPC. An office can be held by only one character, and each character can hold only one office.
+
+note(
+**Vacancy** If an office is unoccupied, its duties can’t be performed. All facilities governed by that office become inactive.
+)
+
+##Session ((++Session))
+The council convenes at the start of each month. 
+
+info(
+##Council Session Summary
+1) Assign and Verify Offices
+2) Perform Duties
+3) Evaluate Dependencies
+4) Resolve Upkeep
+5) Resolve Military
+6) Apply Unrest
+7) Collect Revenue
+8) Downtime
+)
+
+Resolve the Council Session in the following steps:
+
+####1. Assign Offices
+Confirm which characters occupy each office. Offices can be reassigned at this step. If an office is vacant, all facilities governed by that office become inactive immediately.
+
+####2. Perform Duties
+A PC who holds an office can spend 1 Downtime Action to fulfill the responsibilities of that office. If an office does not [Perform Duties](#perform-duties) or is vacant, this triggers **Unperformed Office Duties** for Step 6.
+
+####3. Evaluate Dependencies
+For each facility, check whether its required facilities meet the required tiers (see [Dependencies and Degraded Facilities](#dependencies-and-degraded-facilities)). Otherwise, the  facility triggers **Degraded Facility** for Step 6.
+
+####4. Resolve Upkeep
+Determine whether the capital meets the requirements for [Coverage](#coverage) and whether its [Upkeep](#upkeep) is covered. If it is neither covered nor paid, this triggers **Unpaid Upkeep** for Step 6.
+
+####5. Resolve Military
+Determine total [Military Supply Points](#military) generated from secured resources and total MSP required by standing armies. If generated MSP is less than required, this triggers **Military Supply Shortage** for Step 6.
+
+####6. Apply Unrest
+Apply [Unrest](#unrest) based on triggers from Steps 2–5. Each source can increase Unrest by a maximum of 2.
+*(If a rule triggers Unrest, apply it here. Don’t apply Unrest outside this step.)*
+* Increase Unrest by 1 for each office that triggered **Unperformed Office Duties** in Step 2.
+* Increase Unrest by 1 for each facility that triggered **Degraded Facility** in Step 3.
+* Increase Unrest by 1 if **Unpaid Upkeep** was triggered in Step 4.
+* Increase Unrest by 1 if **Military Supply Shortage** was triggered in Step 5.
+
+If no Unrest is gained from any source above, reduce Unrest by 1.
+
+####7. Collect Revenue
+If the capital meets the requirements for [Revenue](#revenue), generate Revenue and add it to the Treasury.
+
+####8. Downtime
+Each PC may spend their remaining Downtime Actions for the month on [Downtime Activities](#downtime) in the capital.
+
+#Downtime ((+Downtime))
+Between council sessions, characters can pursue projects, cultivate relationships, conduct research, and manage the affairs of the capital.
+
+##Downtime Activities
+Downtime in the capital is measured in months. Each PC has **3 Downtime Actions** per month to spend on the activities listed in this section. Unused Downtime Actions are lost at the end of that month.
+
+Some activities measure time in days or weeks. For these activities, treat 1 month as 3 working weeks (21 working days). In this case, 1 Downtime Action represents 1 working week (7 working days) rather than calendar time.
+
+rules(
+**Legend**
+● — One-Action Downtime Activity  
+●● — Two-Action Downtime Activity  
+●●● — Three-Action Downtime Activity  
+○ — Free-Action Downtime Activity
+)
+
+#####Table: Downtime Activities
+| Activity | Actions |
+| :--- | :---: |
+| [Befriend a Local](#befriend-a-local) | ● |
+| [Coordinate Resources](#coordinate-resources) | ●● |
+| [Earn Income](#earn-income) | ● |
+| [Initiate Project](#initiate-project) | ● |
+| [Perform Duties](#perform-duties) | ● |
+| [Peruse the Capital](#peruse-the-capital) | ● |
+| [Research](#research) | ● |
+| [Retraining](#retraining) | ● |
+| [Train Sootscales or Greengripes](#train-sootscales-or-greengripes) | ● |
+
+item(
+#Befriend a Local ● ((++Befriend a Local))
+-
+;downtime,linguistic
+You build trust with a local NPC through repeated interaction over time.
+
+Each NPC has:
+* a starting attitude toward you (usually Indifferent)  
+* an Influence DC  
+* one or more relevant Skills
+
+Track each relationship separately for each PC.
+
+You can Befriend a Local only once per month per NPC.
+
+Attempt a skill check against the NPC’s Influence DC. Diplomacy is always appropriate, but other skills can apply when interacting through shared interests, professions, beliefs, or personal connections. If the chosen skill does not meaningfully apply to the interaction, treat the result as one degree of success worse.
+
+**Critical Success** Gain 2 Influence Points.
+
+**Success** Gain 1 Influence Point.
+
+**Failure** You make no progress.
+
+**Critical Failure** Lose 1 Influence Point (minimum 0). The GM may additionally worsen the NPC’s attitude if the interaction causes offense, distrust, or conflict.
+
+###Attitude Progression
+
+When you reach the following Influence Point thresholds, the NPC’s attitude toward you improves:
+* **-9 Points** → Hateful
+* **-6 Points** → Hostile
+* **-3 Points** → Unfriendly
+* **0 Points** → Indifferent
+* **3 Points** → Friendly
+* **6 Points** → Helpful
+* **9 Points** → Loyal
+
+Influence Points remain unless reduced by critical failure or narrative consequences.
+
+###Attitude Benefits
+
+NPCs provide benefits appropriate to their role and current attitude.
+
+**Friendly** Minor favors, information, introductions, small discounts (typically 5%), or situational assistance.
+
+**Helpful** Meaningful support such as reducing one Development Project cost by 10%, securing reliable labor, providing trustworthy intelligence, or granting recurring professional assistance.
+
+**Loyal** The NPC becomes a committed ally willing to take personal risks, prioritize your interests, provide institutional or political support, or assist even when inconvenient or dangerous.
+
+The GM determines exact benefits.
+
+###Worsening Attitude
+
+An NPC’s attitude can worsen if you act against their interests, beliefs, reputation, or well-being. Examples include:
+* publicly oppose their political goals  
+* undermine their authority
+* breaking promises
+* harming people or causes they care about  
+* damaging their livelihood or standing  
+
+ 
+The GM determines severity.
+
+* **Minor Strain** Reduce Influence Points by 1.
+* **Major Offense** Worsen attitude by 1 step and reduce Influence to the minimum threshold for the new attitude.
+* **Severe Betrayal** Worsen attitude by 2 steps (minimum Hostile).
+
+If attitude decreases, you immediately lose access to benefits tied to the higher attitude.
+)
+
+item(
+#Coordinate Resources ●● ((++Coordinate Resources))
+-
+;downtime,concentrate
+**Prerequisites** Capital Level 3
+-
+You coordinate the capital’s institutions to support a specific area of expertise. Through briefings, resource allocation, correspondence, and administrative direction, the capital’s officials focus their efforts to assist you.
+
+Choose a [benefit](#benefits) for which you qualify. That benefit becomes active and remains active until you activate a different benefit or no longer meet its requirements.
+
+You can have only one active benefit at a time. Activating a new benefit ends the previous one.
+)
+
+item(
+#Earn Income ● ((++Earn Income))
+-
+;downtime
+You earn money using the standard [Earn Income](https://2e.aonprd.com/Actions.aspx?ID=2364) rules.
+)
+
+item(
+#Initiate Project ● ((++Initiate Project))
+-
+;downtime,manipulate
+
+You initiate a major construction or administrative effort in the capital.
+
+Choose a Development Project such as:
+• [Facility Construction](#facility-construction)
+• [Trade Project](#trade-projects)
+
+Attempt the associated skill check when the project begins. The result determines the project’s final cost and duration.
+
+After determining the result, you must pay the project’s full cost to initiate it. If the project’s cost increases and you cannot immediately pay the additional amount, the project pauses until the remaining cost is paid.
+
+Once initiated, the project proceeds without further supervision from the PCs and requires no additional Downtime Actions while it is underway. Track the remaining time until completion. The project completes automatically when that time has passed.
+
+You can initiate multiple projects at the same time as long as you spend the required Downtime Actions and pay the costs.
+
+**Critical Success** The project proceeds with exceptional efficiency. Reduce either the total cost or the total construction time by 25%.
+
+**Success** The project proceeds as planned.
+
+**Failure** A minor complication increases either the total cost or the total construction time by 10%.
+
+**Critical Failure** A major complication severely disrupts the project. Increase both the total cost and the total construction time by 25%.
+)
+
+item(
+#Perform Duties ● ((++Perform Duties))
+-
+;downtime
+**Requirements** You are assigned to an office of the Council.
+-
+You perform the routine responsibilities of your office, including meetings, oversight, decisions, correspondence, and administration.
+
+You can fulfill these duties from any settlement within your realm. Communication with the capital is maintained through messengers, written correspondence, and established administrative channels.
+)
+
+rules(
+#Unperformed Office Duties
+If an office does not use this activity during the month, this triggers **Unperformed Office Duties** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+)
+
+item(
+#Peruse the Capital ● ((++Peruse the Capital))
+-
+;downtime,linguistic,secret
+You move through taverns, markets, guildhalls, temples, and public offices, gathering rumors and looking for opportunities.
+
+Attempt a Diplomacy or Society check. The GM rolls this check in secret.
+
+**Critical Success** You learn two distinct leads, or you gain useful context that grants a +1 circumstance bonus to your first check directly related to the information.
+
+**Success** You learn a useful rumor, quest opportunity, or meaningful lead.
+
+**Failure** You find nothing noteworthy.
+
+**Critical Failure** You receive misleading information or draw unwanted attention. The GM may introduce a minor complication or a false lead.
+)
+
+item(
+#Research ● ((++Research))
+-
+;downtime,secret
+You pursue a defined Research Goal through study, experimentation, investigation, or development. Research can analyze artifacts, uncover history, develop tactics, explore planes, or pursue other long-term goals.
+
+When a research project begins, the GM defines:
+* a clear Research Goal
+* the required number of Research Points
+* the relevant skill and DC
+* any costs, institutional requirements, or prerequisites
+
+For each Downtime Action you spend on Research, attempt one check toward the Research Goal. Other characters can [Aid](https://2e.aonprd.com/Actions.aspx?ID=2292) as normal.
+
+Large projects may require many Downtime Actions. For example, a project requiring 40 Downtime Actions represents roughly one year of sustained work.
+
+**Critical Success** Gain 2 Research Points.
+
+**Success** Gain 1 Research Point.
+
+**Failure** Gain no Research Points.
+
+**Critical Failure** You suffer a serious setback. Gain no Research Points, and the GM may introduce a complication or reduce your current Research Points by 1 (minimum 0).
+)
+
+item(
+#Retraining ● ((++Retraining))
+-
+;downtime
+You retrain using the standard [Retraining](https://2e.aonprd.com/Rules.aspx?ID=2447) rules.
+)
+
+item(
+#Train Sootscales or Greengripes ● ((++Train Sootscales or Greengripes))
+-
+;downtime
+**Requirements** The Sootscale kobolds and/or the Greengripe goblins reside in the capital and are willing to assist.
+-
+You train an allied community to specialize in a discipline that supports the capital.
+
+Choose either the Sootscales or the Greengripes when you begin. Each community tracks its specialization independently.
+
+Each Downtime Action spent on training allows you to attempt a skill check appropriate to the chosen specialization.
+
+When you reach 3 Training Points, the community gains the chosen specialization.
+
+Each community can maintain only one specialization at a time. Training a new specialization replaces the previous one and requires retraining from the beginning.
+
+**Critical Success** Gain 2 Training Points.
+
+**Success** Gain 1 Training Point.
+
+**Failure** No progress.
+
+**Critical Failure** Reduce Training Points by 1 (minimum 0).
+)
+
+###Sootscale Specializations
+**Structural Reinforcement**
+Once per month, when resolving a Development Project involving Infrastructure or Fortifications, you can treat one Failure as a Success.
+
+**Administrative Support Corps**
+Once per month, when you attempt a Crafting or Engineering Lore check, reroll the check and use the new result.
+
+**Army Training**
+The Sootscales can be trained as a [Kobold Trap Squad](https://2e.aonprd.com/Monsters.aspx?ID=3924).
+
+###Greengripe Specializations
+**Disruptive Innovation**
+Once per month, when you attempt a Crafting or Deception check, reroll the check and use the new result.
+
+**Urban Scouts**
+Once per month, when resolving Peruse the Capital, reroll one failed check and use the new result.
+
+**Army Training**
+The Greengripes can be trained as either [Goblin Get Gang](https://2e.aonprd.com/NPCs.aspx?ID=3642) or [Goblin Rabble](https://2e.aonprd.com/Monsters.aspx?ID=3920).
+
+#Economy ((+Economy))
+The capital’s economy determines whether its institutions can be sustained and whether surplus wealth can be generated.
+
+info(
+##Economy Overview
+1) Determine the capital’s Upkeep based on [Capital Level](#capital-level).
+2) Check whether the capital meets the requirements for Coverage.
+3) If Coverage is met, Upkeep is considered paid.
+4) If Upkeep is covered and the required Treasury and Mint tier exists, the capital generates Revenue.
+)
+
+##Upkeep ((++Upkeep))
+As the capital grows, maintaining its institutions requires ongoing resources such as salaries, infrastructure maintenance, public services, and administrative expenses.
+
+rules(
+#Unpaid Upkeep
+At the start of each month, the capital incurs Upkeep based on its Capital Level. This cost must be fully covered by Coverage or paid manually. If it is neither covered nor paid, this triggers **Unpaid Upkeep** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+)
+
+#####Table: Upkeep
+| Capital Level | Upkeep |
+| :---: | ---: |
+| 1–4 | 225 gp |
+| 5–8 | 450 gp |
+| 9–12 | 1350 gp |
+| 13–16 | 2700 gp |
+| 17–20 | 4050 gp |
+
+##Coverage ((++Coverage))
+Coverage represents the capital’s economic capacity to sustain itself without additional funds.
+
+As the capital develops, increasingly advanced Trade Facilities and Trade Projects are required. Meet the listed requirements to gain a Coverage level; if you no longer meet them, you immediately lose it.
+
+#####Table: Coverage*
+| Capital Level | Facility Requirement | Project Requirement |
+| :---: | :--- | :--- |
+| 1–4 | – | [Trade Project: Encourage Traveling Merchants](#encourage-traveling-merchants) |
+| 5–8 | [Trade Facilities 1: Local Markets](#trade-facilities) | [Trade Project: Establish Market Charter](#establish-market-charter) |
+| 9–12 | [Trade Facilities 2: Trade Halls](#trade-facilities) | [Trade Project: Establish Customs and Tariffs](#establish-customs-and-tariffs) |
+| 13–16 | [Trade Facilities 3: Merchant Guilds](#trade-facilities) | [Trade Project: Establish Trade Routes](#establish-trade-routes) |
+| 17–20 | [Trade Facilities 4: Grand Trade Exchange](#trade-facilities) | [Trade Project: Establish Grand Trade Exchange](#establish-grand-trade-exchange) |
+. * Each Coverage stage builds on the previous one and requires all earlier Coverage requirements.
+
+The following Coverage levels describe these stages of economic development.
+
+####Frontier Trade ((+++Frontier Trade))
+*Capital Level 1–4*
+
+**Requirements**
+
+* [Trade Project: Encourage Traveling Merchants](#encourage-traveling-merchants)
+
+**Effect** Upkeep for Capital Levels 1–4 is fully covered.
+
+####Basic Markets ((+++Basic Markets))
+*Capital Level 5–8*
+
+**Requirements**
+
+* [Frontier Trade](#frontier-trade)
+* [Trade Facilities 1: Local Markets](#trade-facilities)
+* [Trade Project: Establish Market Charter](#establish-market-charter)
+
+**Effect** Upkeep for Capital Levels 5–8 is fully covered.
+
+####Established Trade ((+++Established Trade))
+*Capital Level 9–12*
+
+**Requirements**
+
+* [Basic Markets](#basic-markets)
+* [Trade Facilities 2: Trade Halls](#trade-facilities)
+* [Trade Project: Establish Customs and Tariffs](#establish-customs-and-tariffs)
+
+**Effect** Upkeep for Capital Levels 9–12 is fully covered.
+
+####Regional Trade Hub ((+++Regional Trade Hub))
+*Capital Level 13–16*
+
+**Requirements**
+
+* [Established Trade](#established-trade)
+* [Trade Facilities 3: Merchant Guilds](#trade-facilities)
+* [Trade Project: Establish Trade Routes](#establish-trade-routes)
+
+**Effect** Upkeep for Capital Levels 13–16 is fully covered.
+
+####Major Trade Center ((+++Major Trade Center))
+*Capital Level 17–20*
+
+**Requirements**
+
+* [Regional Trade Hub](#regional-trade-hub)
+* [Trade Facilities 4: Grand Trade Exchange](#trade-facilities)
+* [Trade Project: Establish Grand Trade Exchange](#establish-grand-trade-exchange)
+
+**Effect** Upkeep for Capital Levels 17–20 is fully covered.
+
+##Revenue ((++Revenue))
+Revenue represents the wealth generated by the capital’s economy.
+
+Evaluate Revenue only in Step 7: Collect Revenue of the [Council Session](#session).
+
+The capital generates Revenue only if both of the following conditions are met:
+
+* Upkeep is fully covered by Coverage.
+* Treasury and Mint is at the required tier.
+
+Additional rules:
+
+* Unrest does not prevent Revenue generation.
+* Add generated Revenue to the Treasury.
+
+note(
+**Treasury** Revenue generated by the capital is added to the Treasury, and costs required by these rules are paid from it.
+)
+
+rules(
+#Treasury Misuse
+If funds from the Treasury are used for personal benefit rather than for the capital or the realm, increase [Unrest](#unrest) by 1 for each full multiple of the capital’s monthly [Upkeep](#upkeep) spent (minimum 1).
+)
+
+#####Table: Revenue
+| Capital Level | Facility Requirement | Revenue |
+| :---: | :--- | ---: |
+| 1–4 | – | 300 gp |
+| 5–8 | [Treasury and Mint 1: Treasury Office](#treasury-and-mint) | 600 gp |
+| 9–12 | [Treasury and Mint 2: Tax Authority](#treasury-and-mint) | 1800 gp |
+| 13–16 | [Treasury and Mint 3: State Mint](#treasury-and-mint) | 3600 gp |
+| 17–20 | [Treasury and Mint 4: Central Treasury](#treasury-and-mint) | 5400 gp |
+
+#Military ((+Military))
+Standing armies require ongoing logistical support.
+
+Rather than tracking individual expenses, military logistics are abstracted into Military Supply Points (MSP). Resources generate MSP each month, and armies consume MSP to remain supplied.
+
+info(
+##Military Overview
+1) Determine total Military Supply Points (MSP) generated from secured resources.
+2) Determine total MSP required by all standing armies.
+3) If generated MSP is lower than required MSP, this triggers **Military Supply Shortage**.
+)
+
+##Supply
+
+Each secured resource contributes Military Supply Points (MSP) based on its resource category.
+
+#####Table: Resources
+| Category | MSP | Examples |
+| :--- | :---: | :--- |
+| Food | 1 | Azure Lilies, Cloudberries, Fangberries, Moon Radishes, Silver Eels |
+| Stone | 1 | Clay |
+| Lumber | 2 | Coachwood, Weeping Wood |
+| Ore | 2 | Gold, Iron, Silver |
+| Luxuries | 4 | Gems, Ivory |
+
+The GM may assign additional resources to an existing category or adjust MSP values for exceptional or diminished deposits.
+
+##Maintenance
+Each standing army consumes MSP per month based on its scale, equipment, and demands.
+
+####Light Armies — 1 MSP
+
+* Light Cavalry
+* Light Skirmishers
+* Heavy Skirmishers
+* Lizardfolk Defenders
+* Nomen Scouts
+* Tok-Nikrat Scouts
+* Tiger Lord Berserkers
+
+####Medium Armies — 2 MSP
+
+* Light Infantry
+* Heavy Infantry
+* Sootscale Warriors
+* Greengripe Bombardiers
+
+####Heavy or Elite Armies — 3 MSP
+
+* Heavy Cavalry
+* Heavy Siege
+
+The GM may reclassify unique armies as appropriate.
+
+##Resolution
+Resolve Military during Step 5: Resolve Military of the [Council Session](#session).
+
+rules(
+#Military Supply Shortage
+Determine total Military Supply Points (MSP) generated from secured resources and the MSP required by all standing armies. If generated MSP is lower than required MSP, this triggers **Military Supply Shortage** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+)
+
+In addition, the GM chooses one consequence:
+
+* One army suffers desertion (reduced effectiveness in its next battle)
+* –1 to the next army Morale check
+* One army can’t use one advanced tactic in its next engagement
+
+#Unrest ((+Unrest))
+Unrest represents strain on the capital’s authority and institutions. It increases when governance fails and decreases when stability is restored.
+
+##Sources
+The following conditions increase Unrest. Unrest stacks, but each source can increase it by a maximum of 2.
+
+#####Table: Unrest Sources
+| Source | Trigger |
+| :--- | :--- |
+| [Unperformed Office Duties](#perform-duties) | An office does not perform its duties or is vacant. |
+| [Degraded Facility](#facility-construction) | A facility does not meet its dependencies. |
+| [Unpaid Upkeep](#upkeep) | Upkeep is neither covered nor paid. |
+| [Military Supply Shortage](#resolution) | Generated MSP is lower than required MSP. |
+| [Treasury Misuse](#revenue) | Treasury funds are used for personal benefit rather than for the capital or the realm. |
+. * Additional sources of Unrest can arise from crises, events, or story developments.
+
+##Effects
+Apply Unrest only during Step 6: Apply Unrest of the [Council Session](#session).
+
+For each point of Unrest, apply a cumulative –1 circumstance penalty (maximum –4) to checks that rely on the capital’s institutions, population, or authority.
+
+Unrest does not affect checks made entirely outside the realm.
+
+info(
+##Anarchy
+If Unrest reaches 18, the capital collapses into anarchy. The capital ceases to function as a governing entity, all facilities become inactive, and the council is removed from power (exiled or overthrown).
+)
+
+##Recovery
+If no Unrest is gained, reduce Unrest by 1 during Step 6: Apply Unrest of the [Council Session](#session).
+
+info(
+##Recovering from Anarchy
+Recovering from anarchy requires a major narrative intervention at the GM’s discretion.
+)
+
+=
+head(
+#III - Expansion ((III - Expansion))
+Growth is a force of nature: districts bloom, institutions rise, and influence spreads like firelight. Each new facility is a doorway—into prosperity, conflict, discovery, and unforeseen consequence. In the capital’s shadow, the realm itself begins to take shape.
+-
+)
+
+note(
+##Realm Expansion
+These rules focus on the administration and development of the capital, not the territorial expansion of the realm.
+
+In the [Kingmaker Adventure Path](https://2e.aonprd.com/Sources.aspx?ID=150), the realm’s territorial growth is handled through a narrative approach referred to as *Kingdom in the Background*. The campaign describes how the realm expands as the story progresses. Settlements appear, towns grow, and the PCs’ influence spreads across the region as a natural consequence of their adventures and political decisions.
+
+If you are using Kingmaker, it is recommended to follow those developments as presented in the adventure path rather than introducing additional systems or kingdom actions for territorial expansion. If you are not using Kingmaker or do not have access to those guidelines, the GM could determine how the realm expands based on the campaign’s geography, politics, and the PCs’ achievements.
+-
+If a more structured sense of territorial growth is desired, the expansion can be tracked through claimed hexes. A hex can be claimed only if it has been both Reconnoitered and Cleared. 
+
+At the start of each month, the realm can claim a number of cleared hexes and develop a number of claimed hexes based on its title:
+
+* **Barony** — Claim up to 1 hex and develop up to 1 hex
+* **Duchy** — Claim up to 2 hexes and develop up to 2 hexes
+* **Kingdom** — Claim up to 3 hexes and develop up to 3 hexes
+
+Development includes roads, farms, mines, settlements, and similar improvements.
+
+Claimed hexes become part of the realm and can support settlements, roads, resources, armies, and other developments as appropriate for the campaign.
+)
+
+#Capital Level ((+Capital Level))
+Capital Level measures the capital’s overall development and institutional maturity.
+
+##Capital Points
+Each active facility contributes Capital Points equal to its effective tier.
+
+Capital Level equals half the total Capital Points. It cannot exceed the party’s level and never decreases.
+
+math(
+Capital Level = min(20, max(1, floor(Capital Points ÷ 2)))
+)
+
+#Development ((+Development))
+After the Foundation is complete, the capital expands through Development.
+
+Development Projects are major construction or administrative efforts initiated by the council, including Facility Construction and Trade Projects. Begin them using the [Initiate Project](#initiate-project) Downtime Activity.
+
+##Facility Construction ((++Facility Construction))
+A facility is a major institutional branch of the capital, such as Infrastructure, Military, Religion, or Trade. Constructing a facility represents organizing the labor, materials, and contracts required to build or expand such an institution.
+
+Facilities have four tiers (1–4). Higher tiers require greater investment, time, and expertise.
+
+Choose a facility. You either build it at tier 1 or upgrade it by 1 tier. A facility cannot exceed the maximum tier allowed by the capital’s current [Capital Level](#capital-level). Begin the project using [Initiate Project](#initiate-project). Use the values from the Building and Upgrading Facilities table together with the associated skills listed in the Facilities table. Other characters can [Aid](https://2e.aonprd.com/Actions.aspx?ID=2292) as normal.
+
+#####Table: Building and Upgrading Facilities
+| Tier | Capital Level* | Proficiency* | Skill DC | Cost | Time |
+| :---: | :---: | :---: | :---: | ---: | :---: |
+| 1 | 1 | Trained | 22 | 500 gp | 1 month |
+| 2 | 5 | Expert | 28 | 2000 gp | 2 months |
+| 3 | 9 | Master | 32 | 6000 gp | 5 months |
+| 4 | 13 | Legendary | 36 | 9000 gp | 9 months |
+. * Minimum proficiency requirement to attempt the project’s check
+
+#####Table: Facilities
+| Facility | Office | Skills | Dependencies |
+| :--- | :--- | :--- | :--- |
+| [Administrative Facilities](#administrative-facilities) | Ruler | Society, Diplomacy | —
+| [Infrastructure Facilities](#infrastructure-facilities) | Viceroy | Crafting, Nature, Society | Administrative Facilities
+| [Regional Administration](#regional-administration) | Viceroy | Society, Diplomacy | Administrative Facilities, Infrastructure Facilities
+| [Trade Facilities](#trade-facilities) | Treasurer | Society, Diplomacy, Deception | Infrastructure Facilities
+| [Treasury and Mint](#treasury-and-mint) | Treasurer | Society, Crafting | Administrative Facilities
+| [Diplomatic Quarter](#diplomatic-quarter) | Emissary | Diplomacy, Society | Administrative Facilities
+| [Law and Order Facilities](#law-and-order-facilities) | Warden | Society, Intimidation | Administrative Facilities
+| [Military Facilities](#military-facilities) | General | Athletics, Acrobatics | Administrative Facilities
+| [Fortifications](#fortifications) | General | Crafting, Survival | Infrastructure Facilities
+| [Cultural Institutions](#cultural-institutions) | Counselor | Society, Performance | Administrative Facilities
+| [Educational Institutions](#educational-institutions) | Counselor | Society, Occultism | Infrastructure Facilities
+| [Public Welfare Institutions](#public-welfare-institutions) | Counselor | Society, Medicine | Infrastructure Facilities
+| [Religious Facilities](#religious-facilities) | High Priest | Religion | Administrative Facilities, Infrastructure Facilities
+| [Arcane Facilities](#arcane-facilities) | Magister | Arcana | Educational Institutions
+| [Magical Registry](#magical-registry) | Magister | Arcana, Occultism, Religion | Administrative Facilities
+| [Intelligence Facilities](#intelligence-facilities) | Spymaster | Deception, Stealth, Thievery | Administrative Facilities, Law and Order Facilities
+
+Each of the following facility entries lists several characteristics that determine how the institution functions within the capital.
+
+**Office** The council office responsible for overseeing the facility.
+
+**Skills** The skills used when attempting checks related to this facility, including [Facility Construction](#facility-construction). Use the higher of Intelligence or Wisdom if the listed skill normally uses a different ability. If no listed skill applies, use Crafting.
+
+**Skills/Lores** The listed skills and lores can be chosen for [Institutional Support](#institutional-support) when using [Coordinate Resources](#coordinate-resources).
+
+**Expertise** Expertise represents the institutional knowledge provided by a facility. An active facility’s Expertise can satisfy narrative or institutional prerequisites and may allow the capital to support projects, research, or other activities within that field of expertise.
+
+**Dependencies** The required facility must be built to at least the same tier as the dependent facility.
+
+**Perks** Each facility gains additional benefits at tiers 2 and 4 (see Facility Perks).
+
+note(
+**Active** A facility is active if its governing office is filled.
+
+**Degraded** An active facility becomes degraded if one or more of its dependencies are not met.
+
+**Effective Tier** A degraded facility’s effective tier is the highest tier whose dependencies are currently met.
+
+**Inactive** A facility is inactive if its governing office is vacant. It provides no benefits and contributes no Capital Points.
+)
+
+rules(
+#Degraded Facility
+If a facility is degraded, it functions only at the highest tier whose dependencies are met.
+* It provides benefits only at its effective tier.
+* It contributes Capital Points equal to its effective tier.
+* It cannot support benefits above its effective tier.
+
+Each degraded facility triggers **Degraded Facility** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+
+A facility remains degraded until all dependencies of the current tier are met.
+)
+
+###Facility Perks
+As facilities grow, they provide additional benefits reflecting greater efficiency, influence, and specialization.
+
+Facilities gain perks at the following tiers:
+
+* **Tier 2** — Gain a perk based on the facility’s role.
+* **Tier 3** — The facility can operate without supervision for limited periods.
+* **Tier 4** — Replace the tier 2 perk with a stronger version.
+
+#### Tier 3 — Institutional Stability
+
+At tier 3 or higher, a facility can operate without supervision every other month. If the governing office does not [Perform Duties](#perform-duties), it does not trigger **Unperformed Office Duties**, but must perform its duties normally the following month.
+
+rules(
+#Perk Rules
+Each Facility Perk can be used once per month.
+
+A single check, activity or effect can benefit from only one Facility Perk.
+
+Facility Perks apply only within the capital unless a perk explicitly states otherwise.
+
+Unrest gained during Step 6: Apply Unrest cannot be reduced below 1 by Facility Perks.
+)
+
+#####Table: Facility Perks*
+| Facility | Tier 2 | Tier 4 |
+| :--- | :--- | :--- |
+| Administrative Facilities | Development Projects: Reroll | Development Projects: Failure → Success |
+| Infrastructure Facilities | Development Projects: –1 month time (min. 1) | Development Projects: –2 month time (min. 1) |
+| Regional Administration | Development Projects: –10% cost | Development Projects: –20% cost |
+| Trade Facilities | Equipment trade: ±5% price | Equipment trade: ±10% price |
+| Treasury and Mint | Revenue: +10% | Revenue: +25% |
+| Diplomatic Quarter | Diplomacy: Reroll | Diplomacy: Failure → Success |
+| Law and Order Facilities | Unrest gained (one source): –1 | Unrest gained (one source): Ignore |
+| Military Facilities | MSP demand: –1 | MSP demand: –4 |
+| Fortifications | Defense checks: Reroll | Defense checks: Increase degree of success by one step |
+| Cultural Institutions | Activities with the Linguistic trait: Reroll | Activities with the Linguistic trait: Failure → Success |
+| Educational Institutions | Research: Reroll | Research: Failure → Success |
+| Public Welfare Institutions | Total Unrest: –1 | Total Unrest: –2 |
+| Religious Facilities | Checks using Divine magic: Reroll | Checks using Divine magic: Failure → Success |
+| Arcane Facilities | Checks using Arcane magic: Reroll | Checks using Arcane magic: Failure → Success |
+| Magical Registry | Magical checks: +1 circumstance bonus | Magical checks: +3 circumstance bonus |
+| Intelligence Facilities | Unrest gained (one source): –1 | Unrest gained (one source): Ignore |
+
+--
+
+####Administrative Facilities ((+++Administrative Facilities))
+item(
+**Office** Ruler
+
+**Skills** Society, Diplomacy
+
+**Lores** Legal, Nobility, Bureaucracy
+
+**Expertise** Civic Administration
+
+**Dependencies** —
+
+Administrative Facilities are the structures through which the capital is governed, laws are enacted, and authority is exercised.
+
+* **Tier 1 – Government Hall**
+  A formal seat for councils, audiences, and official decisions.
+* **Tier 2 – Administrative Offices**
+  Dedicated offices handling records, decrees, taxation, and routine governance.
+* **Tier 3 – Judicial Court**
+  A specialized institution overseeing trials, rulings, and legal precedent.
+* **Tier 4 – Central Administration Complex**
+  A fully developed center coordinating administration across the realm.
+)
+
+####Infrastructure Facilities ((+++Infrastructure Facilities))
+item(
+**Office** Viceroy
+
+**Skills** Crafting, Nature, Society
+
+**Lores** Engineering, Architecture, Geography
+
+**Expertise** Civic Engineering
+
+**Dependencies** Administrative Facilities
+
+Infrastructure Facilities coordinate construction, maintenance, and logistics.
+
+* **Tier 1 – Basic Infrastructure**
+  Dirt roads, footpaths, wells, drainage ditches, storehouses, and basic docks or landings.
+* **Tier 2 – Developed Infrastructure**
+  Paved roads, bridges, aqueducts, improved warehouses, and structured docks.
+* **Tier 3 – Integrated Systems**
+  Central planning, coordinated maintenance, supply routes, and logistical networks.
+* **Tier 4 – Major Logistics Network**
+  A comprehensive network linking the capital to the wider realm.
+)
+
+####Regional Administration ((+++Regional Administration))
+item(
+**Office** Viceroy
+
+**Skills** Society, Diplomacy
+
+**Lores** Provincial, Governance, Geography
+
+**Expertise** Provincial Governance
+
+**Dependencies** Administrative Facilities, Infrastructure Facilities
+
+Regional Administration projects authority beyond the capital and integrates surrounding territories.
+
+* **Tier 1 – Local Governance**
+  Officials manage nearby villages, estates, and outlying districts.
+* **Tier 2 – District Administration**
+  Regional offices coordinate taxes, law, and infrastructure.
+* **Tier 3 – Provincial Authority**
+  Central authority oversees major regions and mediates local rule.
+* **Tier 4 – Realm Coordination**
+  Fully integrated governance across the realm.
+)
+
+####Trade Facilities ((+++Trade Facilities))
+item(
+**Office** Treasurer
+
+**Skills** Society, Diplomacy, Deception
+
+**Lores** Mercantile, Accounting, Trade
+
+**Expertise** Mercantile Practice
+
+**Dependencies** Infrastructure Facilities
+
+Trade Facilities organize, regulate, and concentrate economic activity.
+
+* **Tier 1 – Local Markets**
+  Regular markets under basic oversight.
+* **Tier 2 – Trade Halls**
+  Permanent halls for contracts, auctions, and dispute mediation.
+* **Tier 3 – Merchant Guilds**
+  Guilds regulate professions, prices, and access.
+* **Tier 4 – Grand Trade Exchange**
+  A central institution for large-scale and long-distance commerce.
+)
+
+####Treasury and Mint ((+++Treasury and Mint))
+item(
+**Office** Treasurer
+
+**Skills** Society, Crafting
+
+**Lores** Accounting, Taxation, Minting
+
+**Expertise** Fiscal Administration
+
+**Dependencies** Administrative Facilities
+
+Treasury and Mint oversees taxation, budgeting, currency, and state wealth.
+
+* **Tier 1 – Treasury Office**
+  Bookkeeping, storage, and basic expense oversight.
+* **Tier 2 – Tax Authority**
+  Formal tax collection, audits, and enforcement.
+* **Tier 3 – State Mint**
+  Produces and regulates official currency.
+* **Tier 4 – Central Treasury**
+  Coordinates wealth, policy, and finance across the realm.
+)
+
+####Diplomatic Quarter ((+++Diplomatic Quarter))
+item(
+**Office** Emissary
+
+**Skills** Diplomacy, Society
+
+**Lores** Diplomacy, Politics, Foreign
+
+**Expertise** Diplomatic Protocol
+
+**Dependencies** Administrative Facilities
+
+Diplomatic Quarter Facilities manage foreign relations and host diplomatic representatives.
+
+* **Tier 1 – Envoy Residences**
+  Residences and meeting spaces for foreign envoys and visiting dignitaries.
+* **Tier 2 – Embassy Halls**
+  Permanent embassy buildings for diplomatic missions.
+* **Tier 3 – Diplomatic Quarter**
+  A district hosting multiple embassies and negotiation halls.
+* **Tier 4 – International Court**
+  A prestigious institution for treaties, arbitration, and international summits.
+)
+
+####Law and Order Facilities ((+++Law and Order Facilities))
+item(
+**Office** Warden
+
+**Skills** Society, Intimidation
+
+**Lores** Criminal, Underworld, Enforcement
+
+**Expertise** Law Enforcement
+
+**Dependencies** Administrative Facilities
+
+Law and Order Facilities enforce laws, investigate crimes, and maintain internal security.
+
+* **Tier 1 – Watch Posts and Stocks**
+  Guard stations, patrol routes, and public discipline tools.
+* **Tier 2 – Watch Headquarters and Gallows Hill**
+  Central watch command with holding cells and execution sites.
+* **Tier 3 – Prisons, Interrogation Chambers, and Investigation Offices**
+  Purpose-built prisons and formal investigative bodies.
+* **Tier 4 – Marshal Authority and High Enforcement Complex**
+  Coordinated enforcement with specialized investigators and detention centers.
+)
+
+####Military Facilities ((+++Military Facilities))
+item(
+**Office** General
+
+**Skills** Athletics, Acrobatics
+
+**Lores** Warfare, Tactics, Soldier
+
+**Expertise** Martial Training
+
+**Dependencies** Administrative Facilities
+
+Military Facilities organize, train, and house the capital’s armed forces.
+
+* **Tier 1 – Militia Grounds**
+  Training fields for levies and citizen militias.
+* **Tier 2 – Barracks**
+  Permanent housing and training facilities for soldiers.
+* **Tier 3 – Garrison Command**
+  Central command coordinating troops and defense.
+* **Tier 4 – Arsenal and Military Academy**
+  Officer training, advanced tactics, and centralized arms storage.
+)
+
+####Fortifications ((+++Fortifications))
+item(
+**Office** General
+
+**Skills** Crafting, Survival
+
+**Lores** Engineering, Siege
+
+**Expertise** Siegecraft & Defense
+
+**Dependencies** Infrastructure Facilities
+
+Fortifications protect the capital through permanent defensive structures.
+
+* **Tier 1 – Palisades and Watchtowers**
+  Wooden barriers and observation posts.
+* **Tier 2 – Stone Walls and Gates**
+  Reinforced walls and controlled entry points.
+* **Tier 3 – Bastions and Artillery Platforms**
+  Defensive positions designed to resist sieges.
+* **Tier 4 – Citadel and Defensive Network**
+  A layered defensive system protecting the capital and its approaches.
+)
+
+####Cultural Institutions ((+++Cultural Institutions))
+item(
+**Office** Counselor
+
+**Skills** Society, Performance
+
+**Lores** Art, Theater, History
+
+**Expertise** Cultural Expression
+
+**Dependencies** Administrative Facilities
+
+Cultural Institutions shape the capital’s traditions, arts, and public identity.
+
+* **Tier 1 – Public Hall**
+  Gathering space for civic events and proclamations.
+* **Tier 2 – Theatres and Galleries**
+  Venues for performances and exhibitions.
+* **Tier 3 – Opera Houses and Cultural Academies**
+  Institutions for advanced artistic training.
+* **Tier 4 – Grand Cultural District**
+  A renowned cultural center attracting artists and visitors.
+)
+
+####Educational Institutions ((+++Educational Institutions))
+item(
+**Office** Counselor
+
+**Skills** Society, Occultism
+
+**Lores** Academia, Library, Scribing
+
+**Expertise** Scholarly Education
+
+**Dependencies** Infrastructure Facilities
+
+Educational Institutions provide structured learning and preserve knowledge.
+
+* **Tier 1 – Local Schools**
+  Basic literacy, numeracy, and civic education.
+* **Tier 2 – Academies**
+  Formal instruction for specialized professions.
+* **Tier 3 – Colleges and Libraries**
+  Major centers of scholarship and research.
+* **Tier 4 – University Complex**
+  A comprehensive institution of higher learning.
+)
+
+####Public Welfare Institutions ((+++Public Welfare Institutions))
+item(
+**Office** Counselor
+
+**Skills** Society, Medicine
+
+**Lores** Medicine, Labor, Local
+
+**Expertise** Public Welfare
+
+**Dependencies** Infrastructure Facilities
+
+Public Welfare Institutions provide organized support for the population.
+
+* **Tier 1 – Poorhouses and Soup Kitchens**
+  Basic relief for the destitute and displaced.
+* **Tier 2 – Clinics and Orphanages**
+  Care for the sick, injured, and orphaned.
+* **Tier 3 – Hospitals and Welfare Offices**
+  Centralized medical care and welfare administration.
+* **Tier 4 – Comprehensive Welfare System**
+  A broad support network across the capital and surrounding lands.
+)
+
+####Religious Facilities ((+++Religious Facilities))
+item(
+**Office** High Priest
+
+**Skills** Religion
+
+**Lores** Deity, Theology, Ritual
+
+**Expertise** Religious Doctrine
+
+**Dependencies** Administrative Facilities, Infrastructure Facilities
+
+Religious Facilities organize worship, rituals, and spiritual authority.
+
+* **Tier 1 – Shrines**
+  Local sanctuaries for worship and minor rites.
+* **Tier 2 – Temples**
+  Established houses of worship with resident clergy.
+* **Tier 3 – High Temples**
+  Prominent institutions overseeing doctrine and regional influence.
+* **Tier 4 – Grand Cathedral or Sacred Center**
+  A major religious seat hosting large ceremonies and pilgrimages.
+)
+
+####Arcane Facilities ((+++Arcane Facilities))
+item(
+**Office** Magister
+
+**Skills** Arcana
+
+**Lores** Magical Theory, Ancient
+
+**Expertise** Arcane Theory
+
+**Dependencies** Educational Institutions
+
+Arcane Facilities oversee magical study and instruction.
+
+* **Tier 1 – Arcane Studies**
+  Informal magical instruction and study circles.
+* **Tier 2 – Arcane Schools**
+  Organized magical education and apprenticeships.
+* **Tier 3 – Arcane Academies**
+  Institutions for advanced magical research.
+* **Tier 4 – Grand Arcane Institute**
+  A renowned center of magical learning.
+)
+
+####Magical Registry ((+++Magical Registry))
+item(
+**Office** Magister
+
+**Skills** Arcana, Occultism, Religion
+
+**Lores** Magical Law, Registry
+
+**Expertise** Magical Oversight
+
+**Dependencies** Administrative Facilities
+
+Magical Registry Facilities regulate magical practice and documentation.
+
+* **Tier 1 – Spell Records**
+  Basic registries of spellcasters and magical incidents.
+* **Tier 2 – Licensing Office**
+  Formal oversight for magical services.
+* **Tier 3 – Magical Oversight Authority**
+  Institutions investigating magical abuses.
+* **Tier 4 – Arcane Governance Bureau**
+  Central coordination of magical law and policy.
+)
+
+####Intelligence Facilities ((+++Intelligence Facilities))
+item(
+**Office** Spymaster
+
+**Skills** Deception, Stealth, Thievery
+
+**Lores** Espionage, Underworld, Politics
+
+**Expertise** Covert Operations
+
+**Dependencies** Administrative Facilities, Law and Order Facilities
+
+Intelligence Facilities gather information and conduct covert operations.
+
+* **Tier 1 – Informant Network**
+  A loose web of informants across the capital.
+* **Tier 2 – Intelligence Office**
+  A bureau managing agents and intelligence reports.
+* **Tier 3 – Internal Security Bureau**
+  Units focused on conspiracies and espionage.
+* **Tier 4 – Shadow Administration**
+  A secret apparatus coordinating covert operations across the realm.
+)
+
+##Trade Projects ((++Trade Projects))
+Trade Projects represent the organization of markets, tariffs, and trade routes that allow the capital’s economy to grow. Completing them expands commerce and unlocks higher levels of Coverage.
+
+Choose a Trade Project and begin it using [Initiate Project](#initiate-project). Use the values listed in the Trade Projects table together with the associated skills and DCs given in the project’s description. Other characters can [Aid](https://2e.aonprd.com/Actions.aspx?ID=2292) as normal.
+
+#####Table: Trade Projects
+| Project | Proficiency* | Time | Cost |
+| :--- | :---: | :---: | ---: |
+| [Encourage Traveling Merchants](#encourage-traveling-merchants) | Trained | 1 month | 50 gp |
+| [Establish Market Charter](#establish-market-charter) | Expert | 1 month | 200 gp |
+| [Establish Customs and Tariffs](#establish-customs-and-tariffs) | Expert | 2 months | 400 gp |
+| [Establish Trade Routes](#establish-trade-routes) | Master | 3 months | 3200 gp |
+| [Establish Grand Trade Exchange](#establish-grand-trade-exchange) | Legendary | 6 months | 6400 gp |
+. * Minimum proficiency requirement to attempt the project’s check.
+
+item(
+#Encourage Traveling Merchants ((+++Encourage Traveling Merchants))
+-
+;concentrate,linguistic
+**Check** Society DC 20 or Mercantile Lore DC 18
+-
+You encourage traveling merchants and caravans to visit the capital. This establishes a steady flow of itinerant traders, creating the capital’s first reliable circulation of goods and coin.
+)
+
+item(
+#Establish Market Charter ((+++Establish Market Charter))
+-
+;concentrate,linguistic
+**Prerequisites** Encourage Traveling Merchants
+
+**Check** Society DC 24 or Mercantile Lore DC 22
+-
+You formalize recurring markets by establishing trade days, stall rights, fees, and basic regulations. This creates predictable local commerce and stable circulation of goods.
+)
+
+item(
+#Establish Customs and Tariffs ((+++Establish Customs and Tariffs))
+-
+;concentrate,linguistic
+**Prerequisites** Establish Market Charter
+
+**Check** Society DC 28 or Legal Lore DC 26
+-
+You establish standardized tariffs, tolls, and trade rules for goods entering, leaving, or passing through the capital. This creates predictable Revenue and enforceable trade regulation.
+)
+
+item(
+#Establish Trade Routes ((+++Establish Trade Routes))
+-
+;concentrate,linguistic
+**Prerequisites** Establish Customs and Tariffs
+
+**Check** Society DC 32 or Mercantile Lore DC 30
+-
+You negotiate and formalize regular trade routes connecting the capital with surrounding regions. You coordinate caravans, river traffic, or roads to channel commerce through the capital.
+)
+
+item(
+#Establish Grand Trade Exchange ((+++Establish Grand Trade Exchange))
+-
+;concentrate,linguistic
+**Prerequisites** Establish Trade Routes
+
+**Check** Society DC 36 or Mercantile Lore DC 34
+-
+You establish institutions that coordinate long-distance trade, major contracts, and large-scale exchange. The capital becomes an overregional trade hub.
+)
+
+=
+head(
+#IV - Preparation ((IV - Preparation))
+Before the road calls again, the city arms you with more than steel.
+Briefings, favors, training, and careful plans turn danger into opportunity.
+In these moments of quiet readiness, tomorrow’s victories are already being forged.
+-
+)
+
+#Benefits ((+Benefits))
+
+A thriving capital can coordinate its institutions to support the council’s goals. Through its officials, infrastructure, and resources, the city can focus its efforts to assist specific fields of expertise.
+
+rules(
+#Benefit Scope
+Benefits from this section apply only within the realm governed by the capital.
+
+Checks made entirely outside that realm gain no benefit from these rules.
+)
+
+#####Table: Benefits
+| Capital Level | Benefit |
+| :---: | :--- |
+| 3 | [Institutional Support +1](#institutional-support) |
+| 11 | [Institutional Support +2](#institutional-support) |
+| 15 | [Specialized Support](#specialized-support) |
+| 18 | [Institutional Support +3](#institutional-support) |
+| 20 | [Exceptional Support](#exceptional-support) |
+
+item(
+#Institutional Support ((++Institutional Support))
+##3rd
+-
+When you activate Institutional Support through [Coordinate Resources](#coordinate-resources), choose a skill or lore associated with an active [facility](#facility-construction).
+
+You gain a +1 circumstance bonus to checks using that skill or lore.
+
+**Capital Level 11**  
+If the associated facility’s effective tier is at least 2, the bonus increases to +2.
+
+**Capital Level 18**  
+If the associated facility’s effective tier is at least 4, the bonus increases to +3.
+ 
+###Facility Requirements
+-
+If the facility associated with the chosen skill or lore becomes
+* inactive — the benefit immediately ends.
+* degraded — the benefit functions only up to that facility’s effective tier.
+)
+
+item(
+#Specialized Support ((++Specialized Support))
+##15th
+-
+Specialized Support expands Institutional Support.
+
+When you activate Institutional Support, you also gain the following benefit for the same skill or lore.
+
+Once per day, after you attempt a check using that skill or lore but before you learn the result, you can reroll the check and use the new result. This is a fortune effect.
+)
+
+item(
+#Exceptional Support ((++Exceptional Support))
+##20th
+-
+Your capital’s institutions operate with remarkable coordination.
+
+When you activate Institutional Support, choose two different skills or lores associated with an active facility instead of one. You gain the benefits of Institutional Support for both.
+)
+
+=
+head(
+#V - Appendix ((V - Appendix))
+A city runs on words as surely as it runs on stone.
+Here are the terms that carry law, order, growth, and collapse alike.
+When questions arise, this section names the machinery beneath the story.
+-
+)
+
+#Glossary ((+Glossary))
+
+##A ((++A))
+
+###Active Facility
+A facility is active if its governing office is filled. Active facilities provide their normal effects, contribute Capital Points, and can support benefits.
+
+###Active Benefit
+An active benefit is the benefit currently selected through Coordinate Resources. A character can have only one active benefit at a time.
+
+###Anarchy
+Anarchy occurs if Unrest reaches 18. The capital collapses as a governing entity, all facilities become inactive, and the PCs lose power unless the GM provides a major narrative recovery.
+
+###Attitude
+Attitude is an NPC’s current disposition toward a specific PC in the Befriend a Local system.
+
+##B ((++B))
+
+###Basic Markets
+Basic Markets is the second stage of Coverage. It covers Upkeep for Capital Levels 5–8.
+
+###Benefit
+A benefit is an institutional advantage granted by the capital through the benefits rules. Benefits apply only within the realm governed by the capital.
+
+##C ((++C))
+
+###Capital
+The capital is the settlement governed by these rules. It is the center of administration, culture, defense, and trade for the realm it governs.
+
+###Capital Level
+Capital Level measures the capital’s overall development and institutional maturity. It is determined by the capital’s Capital Points, cannot exceed the party’s average level, and never decreases once reached.
+
+###Capital Points
+Capital Points are the points contributed by active facilities toward determining Capital Level. A facility normally contributes points equal to its effective tier.
+
+###Council
+The Council is the governing body of the capital. It consists of the established offices and resolves the Council Session each month.
+
+###Council Session
+The Council Session is the monthly governance sequence resolved at the start of each month. It is the main procedure used to administer the capital.
+
+###Coverage
+Coverage is the capital’s economic capacity to sustain its Upkeep without additional funds. Coverage is gained by meeting the listed trade-related requirements for the capital’s current level.
+
+##D ((++D))
+
+###Degraded
+A facility is degraded if it is active but one or more of its dependencies are not met at the required tier.
+
+###Dependency
+A dependency is another facility that must exist at a sufficient tier for a dependent facility to function fully. If the dependency is not met, the facility becomes degraded.
+
+###Development
+Development is the second phase of capital growth after Foundation. During Development, the capital expands through Facility Construction and Trade Projects.
+
+###Development Project
+A Development Project is a major construction or administrative effort undertaken after Foundation. Development Projects include constructing or upgrading facilities and undertaking Trade Projects.
+
+###Downtime Action
+A Downtime Action is the basic monthly unit of PC activity in the capital. Each PC gains 3 Downtime Actions per month.
+
+###Downtime Activity
+A Downtime Activity is any activity listed in the Downtime section, such as Initiate Project, Perform Duties, or Research.
+
+##E ((++E))
+
+###Effective Tier
+A degraded facility’s effective tier is the highest tier whose dependencies are currently met. The facility provides benefits and Capital Points only at its effective tier.
+
+###Established Trade
+Established Trade is the third stage of Coverage. It covers Upkeep for Capital Levels 9–12.
+
+###Expertise
+Expertise is the institutional knowledge provided by a facility. An active facility’s Expertise can satisfy narrative or institutional prerequisites at the GM’s discretion.
+
+##F ((++F))
+
+###Facility
+A facility is a major institutional branch of the capital, such as Trade Facilities, Military Facilities, or Educational Institutions. Facilities are built and upgraded in tiers.
+
+###Facility Construction
+Facility Construction is the process of building a new facility at tier 1 or upgrading an existing facility by 1 tier.
+
+###Facility Perk
+Facility Perks are benefits granted by a facility at tiers 2 to 4.
+
+###Facility Tier
+A facility tier is the current level of development of a facility, from tier 1 to tier 4.
+
+###Unpaid Upkeep
+Unpaid Upkeep occurs if Upkeep is neither fully covered by Coverage nor paid manually at the start of the month. This increases Unrest in Step 6 of the Council Session.
+
+###Foundation
+Foundation is the first phase of capital development. During Foundation, the PCs complete the five Foundation Projects required to create a functioning capital.
+
+###Foundation Project
+A Foundation Project is one of the five required projects completed during Foundation. Until all Foundation Projects are complete, the capital provides no benefits and cannot use the governance system.
+
+###Frontier Trade
+Frontier Trade is the first stage of Coverage. It covers Upkeep for Capital Levels 1–4.
+
+##I ((++I))
+
+###Inactive
+A facility is inactive if its governing office is vacant. Inactive facilities provide no benefits and contribute no Capital Points.
+
+###Influence DC
+An Influence DC is the DC used when attempting to improve a relationship with an NPC through Befriend a Local.
+
+###Influence Points
+Influence Points track a PC’s progress in building a relationship with a specific NPC.
+
+###Initiate Project
+Initiate Project is the Downtime Activity used to begin a Development Project. It starts the project and determines the project’s final cost and duration.
+
+##M ((++M))
+
+###Major Trade Center
+Major Trade Center is the fifth stage of Coverage. It covers Upkeep for Capital Levels 17–20.
+
+###Military Supply Points
+Military Supply Points (MSP) measure the realm’s capacity to sustain standing armies.
+
+###Military Supply Shortage
+A Military Supply Shortage occurs if total generated MSP is less than the MSP required by all standing armies during the monthly military resolution. This increases Unrest in Step 6 of the Council Session.
+
+##O ((++O))
+
+###Occupied Office
+An occupied office is an office currently assigned to a PC or NPC.
+
+###Office
+An office is one of the formal council positions established by Establish Council, such as General, Ruler, Treasurer, or Warden.
+
+###Operational
+A capital is operational once all five Foundation Projects are complete. An operational capital begins at Capital Level 1 and can use the later rules in this document.
+
+##R ((++R))
+
+###Recovery
+Recovery is the monthly reduction of Unrest by 1 during Step 6 of the Council Session, but only if no Unrest is gained from any source that month.
+
+###Regional Trade Hub
+Regional Trade Hub is the fourth stage of Coverage. It covers Upkeep for Capital Levels 13–16.
+
+###Research Goal
+A Research Goal is the defined objective of a Research project.
+
+###Research Points
+Research Points measure progress toward completing a Research Goal.
+
+###Revenue
+Revenue is the money generated by the capital in Step 7 of the Council Session if Upkeep was fully covered by Coverage and the required Treasury and Mint tier exists.
+
+##T ((++T))
+
+###Trade Project
+A Trade Project is a Development Project that improves the capital’s economy and unlocks higher stages of Coverage.
+
+###Training Points
+Training Points track progress when training the Sootscales or Greengripes toward a specialization.
+
+###Treasury
+The Treasury is the capital’s shared pool of funds. Revenue is added to the Treasury, and costs can be paid from it, from personal funds, or from a combination of both.
+
+###Treasury Misuse
+Treasury Misuse occurs when funds from the Treasury are used for personal benefit rather than for the capital or the realm. This increases Unrest based on the amount taken.
+
+##U ((++U))
+
+###Degraded Facility
+Degraded Facility occur when a facility is degraded because one or more dependencies are not met. Each degraded facility increases Unrest by 1 in Step 6 of the Council Session.
+
+###Unperformed Office Duties
+Unperformed Office Duties occur when an occupied office does not perform its duties during Step 2 of the Council Session. Each such office increases Unrest by 1 in Step 6.
+
+###Unrest
+Unrest represents strain on the capital’s authority and institutions. It increases when governance fails and imposes cumulative penalties on checks made within the realm.
+
+###Upkeep
+Upkeep is the monthly cost required to sustain the capital. It is based on Capital Level and must be fully covered by Coverage or paid manually each month.
+
+##V ((++V))
+
+###Vacancy
+A vacancy exists when an office is unoccupied. If an office is vacant, its duties cannot be performed and all facilities governed by that office become inactive immediately.
+
+=
+#Tables ((+Tables))
+
+| Table | Section |
+|---|---|
+| Table: Foundation Projects | [Foundation](#foundation) |
+| Table: Downtime Activities | [Downtime](#downtime) |
+| Table: Upkeep | [Upkeep](#upkeep) |
+| Table: Coverage | [Coverage](#coverage) |
+| Table: Revenue | [Revenue](#revenue) |
+| Table: Resources | [Military](#military) |
+| Table: Unrest Sources | [Unrest](#unrest) |
+| Table: Building and Upgrading Facilities | [Facility Construction](#facility-construction) |
+| Table: Facilities | [Facility Construction](#facility-construction) |
+| Table: Trade Projects | [Trade Projects](#trade-projects) |
+| Table: Benefits | [Benefits](#benefits) |
+
+=
+head(
+#Legal & Licensing ((Legal & Licensing))
+-
+)
+
+#Copyright ((+Copyright))
+
+Governance Rules © 2026 waldhengst.
+
+Governance Rules is an independently developed, unofficial, non-commercial rules supplement for Pathfinder Second Edition. It was created to provide a lightweight system for capital management and is freely available to the tabletop roleplaying community.
+
+#ORC License ((+ORC License))
+
+##ORC Notice
+
+This product is licensed under the ORC License located at the Library of Congress at TX 9-307-067 and available online at various locations including [azoralaw.com/orclicense](https://azoralaw.com/orclicense/) and [paizo.com/orclicense](https://paizo.com/orclicense).
+
+All warranties are disclaimed as set forth therein.
+
+##Attribution
+
+Governance Rules contains original game mechanics designed for use with Pathfinder Second Edition and draws upon the mechanical foundations of the following ORC-licensed publications:
+
+**Pathfinder Player Core** © 2023 Paizo Inc., Designed by Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland, and Mark Seifter. Authors: Alexander Augunas, Kate Baker, Logan Bonner, Jason Bulmahn, Carlos Cabrera, Calder CaDavid, James Case, Eleanor Ferron, Steven Hammond, Joan Hong, Vanessa Hoskins, James Jacobs, Jenny Jarzabski, Erik Keith, Dustin Knight, Lyz Liddell, Luis Loza, Patchen Mortimer, Dennis Muldoon, Stephen Radney-MacFarland, Mikhail Rekun, David N. Ross, Michael Sayre, Mark Seifter, Kendra Leigh Speedling, Mark Thompson, Clark Valentine, Andrew White, Landon Winkler, and Linda Zayas-Palmer.
+
+**Pathfinder GM Core** © 2023 Paizo Inc., Designed by Logan Bonner and Mark Seifter. Authors: Amirali Attar Olyaee, Logan Bonner, Creighton Broadhurst, Jason Bulmahn, James Case, Jesse Decker, Eleanor Ferron, Fabby Garza Marroquín, Jaym Gates, Matthew Goetz, James Jacobs, Brian R. James, Jenny Jarzabski, Dustin Knight, Jason LeMaitre, Lyz Liddell, Luis Loza, Ron Lundeen, Stephen Radney-MacFarland, David N. Ross, Michael Sayre, Mark Seifter, Owen K.C. Stephens, Amber Stewart, Clark Valentine, Landon Winkler, and Linda Zayas-Palmer.
+
+If you use the Licensed Material from Governance Rules in your own published work, please credit it as follows:
+
+**Governance Rules © 2026 waldhengst.**
+
+##Reserved Material
+
+Reserved Material includes all elements designated as Reserved Material under the ORC License, including the project identity, author pseudonym, original non-mechanical introductory prose, and distinctive visual presentation.
+
+The original custom CSS code is separately licensed under the MIT License as described below.
+
+Third-party trademarks, proper names, fictional settings, characters, organizations, and other protected intellectual property remain the property of their respective rights holders and are not licensed by waldhengst under the ORC License.
+
+In particular, protected elements associated with Pathfinder and the Kingmaker Adventure Path are excluded from the material offered under the ORC License.
+
+##Expressly Designated Licensed Material
+
+No additional Reserved Material is expressly designated as Licensed Material.
+
+All original game mechanics and their associated rules text, tables, formulas, and mechanical definitions are available under the ORC License in accordance with its terms.
+
+The non-commercial nature of this project does not restrict the rights granted under the ORC License, including the commercial use of Licensed Material. It applies to the distribution of Governance Rules as a Community Use project containing protected Paizo material.
+
+#MIT License ((+MIT License))
+
+The original custom CSS code used to style Governance Rules is licensed under the [MIT License](https://opensource.org/license/mit).
+
+Copyright © 2026 waldhengst.
+
+This license applies exclusively to the original CSS code and does not extend to third-party fonts, trademarks, fictional settings, or other protected material.
+
+#Paizo Community Use Policy ((+Paizo Community Use Policy))
+
+Governance Rules uses trademarks and/or copyrights owned by Paizo Inc., used under Paizo's Community Use Policy (paizo.com/licenses/communityuse). We are expressly prohibited from charging you to use or access this content. Governance Rules is not published, endorsed, or specifically approved by Paizo. For more information about Paizo Inc. and Paizo products, visit paizo.com.
+
+The use of Paizo's intellectual property under the Community Use Policy does not grant downstream users any rights to that intellectual property under the ORC License.
+
+Anyone wishing to reuse protected Paizo material must independently comply with the applicable Paizo policies and licenses.
+
+* [Paizo Community Use Policy](https://paizo.com/licenses/communityuse)
+
+#Sources & References ((+Sources & References))
+
+Governance Rules was originally developed for the Kingmaker Adventure Path and draws inspiration from the Pathfinder Second Edition game system.
+
+The following publications are acknowledged as sources of inspiration, mechanical foundations, and external rules references:
+
+* **Pathfinder Player Core** © 2023 Paizo Inc.
+* **Pathfinder GM Core** © 2023 Paizo Inc.
+* **Pathfinder NPC Core** © 2025, Paizo Inc.
+* **Pathfinder Battlecry!** © 2025 Paizo Inc.
+* **Pathfinder Kingmaker Adventure Path** © 2022, Paizo Inc. All Rights Reserved.
+
+##Kingmaker Credits
+
+**Authors** Steven T. Helt, Tim Hitchcock, James Jacobs, Ron Lundeen, Robert G. McCreary, Jason Nelson, Richard Pett, Tom Phillips, Neil Spicer, and Greg A. Vaughan.
+
+**Additional Writing** Mike Ferguson, Victoria Jaczko, Jacob W. Michaels, Dennis Muldoon, Linda Zayas-Palmer, Alex Riggs, F. Wesley Schneider, Mike Welham, and Scott D. Young.
+
+**Development Lead** James Jacobs.
+
+**Design Lead** Mark Seifter.
+
+##Trademark Notice
+
+Paizo, the Paizo golem logo, Pathfinder, the Pathfinder logo, Pathfinder Society, Starfinder, and the Starfinder logo are registered trademarks of Paizo Inc.; the Pathfinder P logo, Pathfinder Accessories, Pathfinder Adventure Card Game, Pathfinder Adventure Card Society, Pathfinder Adventure Path, Pathfinder Adventures, Pathfinder Battles, Pathfinder Combat Pad, Pathfinder Flip-Mat, Pathfinder Flip-Tiles, Pathfinder Legends, Pathfinder Lost Omens, Pathfinder Pawns, Pathfinder Roleplaying Game, Pathfinder Tales, Starfinder Adventure Path, Starfinder Combat Pad, Starfinder Flip-Mat, Starfinder Flip-Tiles, Starfinder Pawns, Starfinder Roleplaying Game, and Starfinder Society are trademarks of Paizo Inc.
+
+##Online References
+
+Official Pathfinder rules referenced throughout this document are available through [Archives of Nethys](https://2e.aonprd.com/).
+
+Additional author credits, copyright notices, and licensing information for the referenced publications are available on the [Archives of Nethys Licenses page](https://2e.aonprd.com/Licenses.aspx).
+
+#Contact ((+Contact))
+
+**Author and Maintainer:** waldhengst
+
+For questions, feedback, bug reports, and suggestions, please use the project's GitHub Issues.
+
+For private inquiries, please contact the maintainer via Reddit.
+
+* [GitHub Repository](https://github.com/waldhengst/pf2e-governance-rules)
+* [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues)
+* [Reddit](https://www.reddit.com/user/waldhengst/)
+
+=
+head(
+#Version History ((Version History))
+-
+)
+
+#Current Version ((+Current Version))
+**Version 1.0**
+
+#Change Log ((+Change Log))
+**Version 1.0**
+* First public release.

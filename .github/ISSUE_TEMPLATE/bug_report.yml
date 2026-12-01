@@ -1,0 +1,91 @@
+
+name: Bug Report
+description: Report an error, inconsistency, or unintended behavior in Governance Rules.
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Governance Rules!
+
+        Before submitting a report, please check whether a similar issue already exists.
+
+        Please do not include sensitive or personal information.
+
+  - type: input
+    id: version
+    attributes:
+      label: Rules Version
+      description: Which version of Governance Rules are you using?
+      placeholder: "e.g. 1.0.0 or latest development version"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Affected Section
+      description: Which section of the rules is affected?
+      options:
+        - Foreword
+        - Establishment
+        - Governance
+        - Expansion
+        - Preparation
+        - Appendix
+        - Legal & Licensing
+        - Layout & Presentation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: rule
+    attributes:
+      label: Affected Rule or Mechanic
+      description: Specify the affected rule, activity, facility, or table.
+      placeholder: "e.g. Capital Level, Perform Duties, Facility Perks"
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Description of the Problem
+      description: What is incorrect, inconsistent, or not working as intended?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should happen instead?
+    validations:
+      required: false
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example or Steps to Reproduce
+      description: If applicable, provide an example or describe how the problem occurs during play.
+    validations:
+      required: false
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested Solution
+      description: If you have an idea for resolving the problem, describe it here.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Include any relevant screenshots, references, or additional information.
+    validations:
+      required: false

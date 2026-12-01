@@ -1,0 +1,92 @@
+
+name: Feature Request
+description: Suggest a new feature, rule, mechanic, or improvement to Governance Rules.
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping shape the future of Governance Rules!
+
+        Before submitting a proposal, please check whether a similar suggestion already exists.
+
+        Please keep the project's design principles in mind, particularly accessibility, meaningful decisions, and minimal bookkeeping.
+
+  - type: input
+    id: version
+    attributes:
+      label: Rules Version
+      description: Which version of Governance Rules is your proposal based on?
+      placeholder: "e.g. 1.0.0 or latest development version"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Affected Section
+      description: Which section of the rules would your proposal affect?
+      multiple: true
+      options:
+        - Foreword
+        - Establishment
+        - Governance
+        - Expansion
+        - Preparation
+        - Appendix
+        - Legal & Licensing
+        - Layout & Presentation
+        - Entire System
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: What problem, limitation, or opportunity does your proposal address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Feature or Improvement
+      description: Describe the change you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example of Play
+      description: If applicable, describe how the proposed feature would work during an actual campaign.
+    validations:
+      required: false
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on Existing Rules
+      description: How might your proposal affect existing mechanics, balance, complexity, bookkeeping, or ongoing campaigns?
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered other approaches to addressing the same problem or opportunity?
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Include any relevant playtesting experiences, references, or additional information.
+    validations:
+      required: false

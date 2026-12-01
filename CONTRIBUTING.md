@@ -34,6 +34,27 @@ When proposing changes, please consider the project's core design principles:
 
 New mechanics should provide meaningful benefits without introducing unnecessary complexity.
 
+## Community Discussions
+
+[GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions) provides an open space for community members to exchange ideas, ask questions, and share experiences.
+
+Discussions are particularly suitable for:
+
+- General questions about the rules
+- Exploratory ideas and informal suggestions
+- Collaborative development of new concepts
+- Campaign experiences and stories
+- House rules and alternative mechanics
+- Community polls and design discussions
+
+If a discussion results in a concrete proposal, an identified problem, or an actionable task, it may be followed up through a GitHub Issue.
+
+Where applicable, reference the original discussion when creating an Issue.
+
+A prior discussion is not required to submit an Issue, particularly when reporting bugs or other clearly identified problems.
+
+Not every discussion needs to result in a change to the official rules. Sharing experiences, answering questions, and developing alternative approaches are valuable contributions in their own right.
+
 ## Reporting Issues and Providing Feedback
 
 Use [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues) to report problems, share feedback, or propose improvements.
@@ -71,7 +92,9 @@ Please avoid sharing personal information about your players without their permi
 
 ## Proposing Rule Changes
 
-Substantial changes to existing mechanics or proposals for new systems should preferably be discussed through an Issue before implementation.
+Substantial changes to existing mechanics or proposals for new systems should preferably be discussed through GitHub Discussions or an Issue before implementation.
+
+Discussions are particularly suitable for exploring ideas collaboratively, while Issues should be used to document concrete proposals and track actionable changes.
 
 When proposing a change, consider explaining:
 
@@ -168,7 +191,9 @@ Please refer to the project's [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Contact
 
-For public discussions, feedback, and contributions, please use [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues).
+For general discussions, questions, and community exchange, please use [GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions).
+
+For bug reports, concrete proposals, structured feedback, and actionable tasks, please use [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues).
 
 For private inquiries, you can contact the maintainer via [Reddit](https://www.reddit.com/user/waldhengst/).
 

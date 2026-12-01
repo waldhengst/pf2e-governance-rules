@@ -1,0 +1,146 @@
+
+name: Balance Feedback
+description: Provide feedback on the balance of existing rules and mechanics.
+title: "[Balance]: "
+labels: ["balance"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the balance of Governance Rules!
+
+        Balance feedback is welcome whether it is based on actual gameplay, calculations, simulations, or theoretical analysis.
+
+        Before submitting feedback, please check whether a similar issue already exists.
+
+  - type: input
+    id: version
+    attributes:
+      label: Rules Version
+      description: Which version of Governance Rules are you evaluating?
+      placeholder: "e.g. 1.0.0 or latest development version"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mechanic
+    attributes:
+      label: Affected Mechanic
+      description: Which mechanics are affected by your feedback?
+      multiple: true
+      options:
+        - Foundation Projects
+        - Council and Offices
+        - Downtime Actions and Activities
+        - Upkeep and Coverage
+        - Revenue and Treasury
+        - Military Supply and Maintenance
+        - Unrest and Recovery
+        - Capital Level and Progression
+        - Facility Construction and Upgrades
+        - Facility Dependencies
+        - Facility Perks
+        - Trade Projects
+        - Benefits
+        - Realm Expansion
+        - Overall System
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: Type of Balance Concern
+      description: What kind of balance concern have you identified?
+      multiple: true
+      options:
+        - Too strong or beneficial
+        - Too weak or insufficient
+        - Too expensive
+        - Too inexpensive
+        - Too difficult
+        - Too easy
+        - Progression too slow
+        - Progression too fast
+        - Excessive bookkeeping or complexity
+        - Unintended interactions or exploits
+        - Lack of meaningful choices
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Basis of Feedback
+      description: What is your feedback based on?
+      multiple: true
+      options:
+        - Actual gameplay
+        - Calculations or mathematical analysis
+        - Simulation or hypothetical scenarios
+        - Theoretical analysis
+        - Comparison with other game mechanics
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: party_level
+    attributes:
+      label: Party Level
+      description: If applicable, specify the party level or level range.
+      placeholder: "e.g. 10 or 8-12"
+    validations:
+      required: false
+
+  - type: input
+    id: capital_level
+    attributes:
+      label: Capital Level
+      description: If applicable, specify the affected Capital Level or level range.
+      placeholder: "e.g. 6 or 5-8"
+    validations:
+      required: false
+
+  - type: textarea
+    id: concern
+    attributes:
+      label: Description of the Balance Concern
+      description: Explain what appears unbalanced and why.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence_details
+    attributes:
+      label: Supporting Examples or Analysis
+      description: Provide relevant gameplay examples, calculations, comparisons, or observations.
+    validations:
+      required: false
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on Gameplay
+      description: How does the identified concern affect player decisions, progression, enjoyment, or administrative effort?
+    validations:
+      required: false
+
+  - type: textarea
+    id: adjustment
+    attributes:
+      label: Suggested Adjustment
+      description: If you have a proposed solution, describe the adjustment and its expected effects.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Include any relevant house rules, campaign circumstances, screenshots, or additional information.
+    validations:
+      required: false

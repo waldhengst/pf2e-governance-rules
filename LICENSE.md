@@ -33,6 +33,16 @@ Such material is not licensed by waldhengst under the ORC License or the MIT Lic
 - [Community Use Notice](COMMUNITY-USE.md)
 - [Official Paizo Community Use Policy](https://paizo.com/licenses/communityuse)
 
+## Creative Commons Attribution-ShareAlike 4.0 International
+
+The project's [Code of Conduct](CODE_OF_CONDUCT.md) is adapted from Contributor Covenant, version 3.0, stewarded by the Organization for Ethical Source.
+
+The adapted Code of Conduct is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Modifications include project-specific reporting instructions.
+
+This license applies exclusively to the Code of Conduct and does not affect the licensing of the remaining project content.
+
 ## Third-Party Material
 
 Third-party trademarks, fictional settings, characters, organizations, fonts, and other protected intellectual property remain subject to their respective licenses and rights holders.

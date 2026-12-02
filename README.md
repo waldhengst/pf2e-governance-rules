@@ -2,10 +2,8 @@
 # Governance Rules
 
 <p align="center">
-  <img src="assets/logo.png" alt="Governance Rules – A lightweight capital management system for Pathfinder Second Edition" width="600">
+  <img src="assets/logo.png" alt="Governance Rules logo" width="520">
 </p>
-
-*A lightweight capital management system for Pathfinder Second Edition.*
 
 ## About the Project
 

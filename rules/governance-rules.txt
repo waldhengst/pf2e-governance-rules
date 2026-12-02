@@ -1134,7 +1134,7 @@ The following conditions increase Unrest. Unrest stacks, but each source can inc
 | [Unperformed Office Duties](#perform-duties) | An office does not perform its duties or is vacant. |
 | [Degraded Facility](#facility-construction) | A facility does not meet its dependencies. |
 | [Unpaid Upkeep](#upkeep) | Upkeep is neither covered nor paid. |
-| [Military Supply Shortage](#resolution) | Generated MSP is lower than required MSP. |
+| [Military Supply Shortage](#military) | Generated MSP is lower than required MSP. |
 | [Treasury Misuse](#revenue) | Treasury funds are used for personal benefit rather than for the capital or the realm. |
 . * Additional sources of Unrest can arise from crises, events, or story developments.
 

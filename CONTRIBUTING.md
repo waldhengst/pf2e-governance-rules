@@ -152,6 +152,7 @@ By submitting a contribution intended for inclusion in Governance Rules, you agr
 
 - Original game mechanics and associated rules text under the ORC License.
 - Original custom CSS code under the MIT License.
+- Contributions to the Code of Conduct under the CC BY-SA 4.0 License.
 
 You must have the necessary rights to submit your contribution under the applicable license.
 

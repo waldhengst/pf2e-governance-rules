@@ -170,13 +170,17 @@ For further information, see:
 
 ## Review and Decision-Making
 
-Governance Rules is a community-oriented project maintained by waldhengst.
+Governance Rules is a community-oriented project founded and originally developed by waldhengst.
 
 All contributions are subject to review. Proposed changes may be accepted, revised, deferred, or declined based on their compatibility with the project's design principles, balance, scope, and overall direction.
 
-Community feedback informs the development of the project, while the maintainer retains final editorial and design responsibility.
+Community feedback informs the development of the project, while the active maintainers retain final editorial and design responsibility.
 
 Acceptance of a contribution does not imply that every related suggestion will be incorporated into future versions.
+
+The long-term goal is to establish an independently maintained community project. Contributors interested in taking on greater responsibilities or eventually becoming maintainers are encouraged to express their interest.
+
+Project maintenance and decision-making responsibilities are independent of original authorship.
 
 ## Releases
 

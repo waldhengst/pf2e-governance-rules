@@ -110,6 +110,14 @@ For more information, please read the [Contribution Guidelines](CONTRIBUTING.md)
 
 Governance Rules is currently being prepared for its first public release.
 
+## Use of Generative AI
+
+Governance Rules was originally conceived and developed by waldhengst for a personal Pathfinder Second Edition campaign.
+
+Generative AI tools were used during the initial development to assist with rules design, balancing, writing, editing, formatting, CSS development, project documentation, and the creation of visual assets.
+
+The design direction, editorial decisions, and final content of the initial release were reviewed and approved by the original author.
+
 ## Legal & Licensing
 
 Governance Rules is an independently developed, unofficial, non-commercial project.

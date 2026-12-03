@@ -110,6 +110,18 @@ For more information, please read the [Contribution Guidelines](CONTRIBUTING.md)
 
 Governance Rules is currently being prepared for its first public release.
 
+## Long-Term Project Vision
+
+Governance Rules was founded and originally developed by waldhengst.
+
+The long-term goal is to establish an independently maintained community project that can continue to evolve beyond the involvement of its original author.
+
+While waldhengst initially oversees the project, contributors interested in taking on greater responsibilities are particularly welcome. These responsibilities may include rules development, balancing, documentation, community moderation, and release management.
+
+The intention is to eventually transfer project ownership and maintenance to dedicated community members while preserving recognition of the project's original authorship.
+
+Future maintainers will be free to shape the project's direction and development independently, within the applicable licensing framework.
+
 ## Use of Generative AI
 
 Governance Rules was originally conceived and developed by waldhengst for a personal Pathfinder Second Edition campaign.
@@ -135,7 +147,9 @@ For detailed licensing information, attribution, and third-party credits, please
 
 ## Contact
 
-**Author and Maintainer:** waldhengst
+**Founder & Original Author:** waldhengst
+
+**Maintainer:** waldhengst
 
 - [GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions) — Community discussions and questions
 - [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues) — Structured feedback and proposals

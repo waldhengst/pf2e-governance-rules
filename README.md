@@ -108,7 +108,11 @@ For more information, please read the [Contribution Guidelines](CONTRIBUTING.md)
 
 ## Project Status
 
-Governance Rules is currently being prepared for its first public release.
+Governance Rules is publicly available and maintained as a community-oriented hobby project.
+
+The system will continue to evolve through community feedback, playtesting, and practical experience.
+
+The [latest stable release](https://github.com/waldhengst/pf2e-governance-rules/releases/latest) is recommended for use in ongoing campaigns.
 
 ## Long-Term Project Vision
 

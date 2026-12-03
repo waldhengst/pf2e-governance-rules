@@ -55,7 +55,9 @@ The separate licensing of the original custom CSS code under the MIT License rem
 
 ## Contact
 
-**Author and Maintainer:** waldhengst
+**Founder & Original Author:** waldhengst
+
+**Maintainer:** waldhengst
 
 - [GitHub Discussions](https://github.com/waldhengst/pf2e-governance-rules/discussions)
 - [GitHub Issues](https://github.com/waldhengst/pf2e-governance-rules/issues)

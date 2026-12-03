@@ -55,7 +55,9 @@ Paizo, the Paizo golem logo, Pathfinder, the Pathfinder logo, Pathfinder Society
 
 ## Contact
 
-**Author and Maintainer:** waldhengst
+**Founder & Original Author:** waldhengst
+
+**Maintainer:** waldhengst
 
 For general discussions, questions, and community exchange, please use the project's GitHub Discussions.
 

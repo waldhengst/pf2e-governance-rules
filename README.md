@@ -122,6 +122,8 @@ The intention is to eventually transfer project ownership and maintenance to ded
 
 Future maintainers will be free to shape the project's direction and development independently, within the applicable licensing framework.
 
+If you are interested in becoming a maintainer or eventually taking over the project, please join the [Looking for Future Maintainers](https://github.com/waldhengst/pf2e-governance-rules/discussions/16) discussion.
+
 ## Use of Generative AI
 
 Governance Rules was originally conceived and developed by waldhengst for a personal Pathfinder Second Edition campaign.

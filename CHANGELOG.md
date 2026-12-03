@@ -26,8 +26,28 @@ Changes are grouped into the following categories where applicable:
 
 ## [Unreleased]
 
-Preparation for the first public release.
+No unreleased changes at this time.
 
 ## Release History
 
-No public releases have been published yet.
+### [1.0.0] - 2026-12-04
+
+First public release of Governance Rules.
+
+#### Added
+
+- Five Foundation Projects for establishing a functioning capital.
+- Council offices and a structured monthly Council Session.
+- Nine Downtime Activities, including relationship development, research, and community specialization.
+- Economic management through Upkeep, Coverage, Revenue, and Treasury.
+- Military logistics using Military Supply Points.
+- Unrest mechanics and governance-related consequences.
+- Capital Level progression tied to institutional development and Party Level.
+- Sixteen facilities with four development tiers, dependencies, institutional expertise, and Facility Perks.
+- Five Trade Projects supporting economic development.
+- An optional framework for territorial expansion.
+- Institutional Support, Specialized Support, and Exceptional Support.
+- A comprehensive glossary and table index.
+- A custom visual theme and editable rules source.
+- Licensing, attribution, and contribution documentation.
+- Community infrastructure for feedback, collaboration, and playtesting.

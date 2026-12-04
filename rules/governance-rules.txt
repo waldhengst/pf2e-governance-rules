@@ -623,14 +623,17 @@ Determine whether the capital meets the requirements for [Coverage](#coverage) a
 Determine total [Military Supply Points](#military) generated from secured resources and total MSP required by standing armies. If generated MSP is less than required, this triggers **Military Supply Shortage** for Step 6.
 
 ####6. Apply Unrest
-Apply [Unrest](#unrest) based on triggers from Steps 2–5. Each source can increase Unrest by a maximum of 2.
+Apply [Unrest](#unrest) based on all triggered sources. Each source can increase Unrest by a maximum of 2.
 *(If a rule triggers Unrest, apply it here. Don’t apply Unrest outside this step.)*
 * Increase Unrest by 1 for each office that triggered **Unperformed Office Duties** in Step 2.
 * Increase Unrest by 1 for each facility that triggered **Degraded Facility** in Step 3.
 * Increase Unrest by 1 if **Unpaid Upkeep** was triggered in Step 4.
 * Increase Unrest by 1 if **Military Supply Shortage** was triggered in Step 5.
+* Increase Unrest by 2 if **Treasury Misuse** was triggered since Unrest was last applied.
+* Apply Unrest from any additional sources determined by the GM.
 
-If no Unrest is gained from any source above, reduce Unrest by 1.
+If no Unrest is gained from any source, reduce Unrest by 1 (minimum 0).
+
 
 ####7. Collect Revenue
 If the capital meets the requirements for [Revenue](#revenue), generate Revenue and add it to the Treasury.
@@ -810,7 +813,7 @@ You can fulfill these duties from any settlement within your realm. Communicatio
 
 rules(
 #Unperformed Office Duties
-If an office does not use this activity during the month, this triggers **Unperformed Office Duties** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+If an office does not perform its duties or is vacant, this triggers **Unperformed Office Duties** for the [Council Session](#session).
 )
 
 =
@@ -929,7 +932,7 @@ As the capital grows, maintaining its institutions requires ongoing resources su
 
 rules(
 #Unpaid Upkeep
-At the start of each month, the capital incurs Upkeep based on its Capital Level. This cost must be fully covered by Coverage or paid manually. If it is neither covered nor paid, this triggers **Unpaid Upkeep** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+At the start of each month, the capital incurs Upkeep based on its Capital Level. This cost must be fully covered by Coverage or paid manually. If it is neither covered nor paid, this triggers **Unpaid Upkeep** for the [Council Session](#session).
 )
 
 #####Table: Upkeep
@@ -1036,7 +1039,7 @@ note(
 
 rules(
 #Treasury Misuse
-If funds from the Treasury are used for personal benefit rather than for the capital or the realm, increase [Unrest](#unrest) by 1 for each full multiple of the capital’s monthly [Upkeep](#upkeep) spent (minimum 1).
+If funds from the Treasury are used for personal benefit rather than for the capital or the realm, this triggers **Treasury Misuse** for the [Council Session](#session).
 )
 
 #####Table: Revenue
@@ -1059,7 +1062,7 @@ info(
 ##Military Overview
 1) Determine total Military Supply Points (MSP) generated from secured resources.
 2) Determine total MSP required by all standing armies.
-3) If generated MSP is lower than required MSP, this triggers **Military Supply Shortage**.
+3) If generated MSP is lower than required MSP, this triggers **Military Supply Shortage** for the [Council Session](#session).
 )
 
 ##Supply
@@ -1111,10 +1114,10 @@ Resolve Military during Step 5: Resolve Military of the [Council Session](#sessi
 
 rules(
 #Military Supply Shortage
-Determine total Military Supply Points (MSP) generated from secured resources and the MSP required by all standing armies. If generated MSP is lower than required MSP, this triggers **Military Supply Shortage** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+Determine total Military Supply Points (MSP) generated from secured resources and the MSP required by all standing armies. If generated MSP is lower than required MSP, this triggers **Military Supply Shortage** for the [Council Session](#session).
 )
 
-In addition, the GM chooses one consequence:
+If **Military Supply Shortage** is triggered, the GM also chooses one consequence:
 
 * One army suffers desertion (reduced effectiveness in its next battle)
 * –1 to the next army Morale check
@@ -1126,7 +1129,7 @@ In addition, the GM chooses one consequence:
 Unrest represents strain on the capital’s authority and institutions. It increases when governance fails and decreases when stability is restored.
 
 ##Sources
-The following conditions increase Unrest. Unrest stacks, but each source can increase it by a maximum of 2.
+The following conditions increase Unrest. Unrest stacks, but each source can increase it by a maximum of 2 per Council Session.
 
 #####Table: Unrest Sources
 | Source | Trigger |
@@ -1147,7 +1150,7 @@ Unrest does not affect checks made entirely outside the realm.
 
 info(
 ##Anarchy
-If Unrest reaches 18, the capital collapses into anarchy. The capital ceases to function as a governing entity, all facilities become inactive, and the council is removed from power (exiled or overthrown).
+If Unrest reaches or exceeds 18, the capital collapses into anarchy. The capital ceases to function as a governing entity, all facilities become inactive, and the council is removed from power (exiled or overthrown).
 )
 
 ##Recovery
@@ -1275,7 +1278,7 @@ If a facility is degraded, it functions only at the highest tier whose dependenc
 * It contributes Capital Points equal to its effective tier.
 * It cannot support benefits above its effective tier.
 
-Each degraded facility triggers **Degraded Facility** for the [Council Session](#session), increasing [Unrest](#unrest) by 1 when you resolve Step 6: Apply Unrest.
+Each degraded facility triggers **Degraded Facility** for the [Council Session](#session).
 
 A facility remains degraded until all dependencies of the current tier are met.
 )
@@ -1933,7 +1936,7 @@ Coverage is the capital’s economic capacity to sustain its Upkeep without addi
 A facility is degraded if it is active but one or more of its dependencies are not met at the required tier.
 
 ###Degraded Facility
-Degraded Facility occurs when a facility is degraded because one or more dependencies are not met. Each degraded facility increases Unrest by 1 in Step 6 of the Council Session.
+Degraded Facility is triggered when a facility is degraded because one or more of its dependencies are not met. Resolve the resulting Unrest in Step 6 of the Council Session.
 
 ###Dependency
 A dependency is another facility that must exist at a sufficient tier for a dependent facility to function fully. If the dependency is not met, the facility becomes degraded.
@@ -2011,7 +2014,7 @@ Major Trade Center is the fifth stage of Coverage. It covers Upkeep for Capital 
 Military Supply Points (MSP) measure the realm’s capacity to sustain standing armies.
 
 ###Military Supply Shortage
-A Military Supply Shortage occurs if total generated MSP is less than the MSP required by all standing armies during the monthly military resolution. This increases Unrest in Step 6 of the Council Session.
+Military Supply Shortage is triggered if total generated MSP is less than the MSP required by all standing armies during the monthly military resolution.
 
 ##O ((++O))
 
@@ -2027,7 +2030,7 @@ A capital is operational once all five Foundation Projects are complete. An oper
 ##R ((++R))
 
 ###Recovery
-Recovery is the monthly reduction of Unrest by 1 during Step 6 of the Council Session, but only if no Unrest is gained from any source that month.
+Recovery is the monthly reduction of Unrest by 1 (minimum 0) during Step 6 of the Council Session, but only if no Unrest is gained from any source.
 
 ###Regional Trade Hub
 Regional Trade Hub is the fourth stage of Coverage. It covers Upkeep for Capital Levels 13–16.
@@ -2055,18 +2058,18 @@ Training Points track progress when training the Sootscales or Greengripes towar
 The Treasury is the capital’s shared pool of funds. Revenue is added to the Treasury, and costs can be paid from it, from personal funds, or from a combination of both.
 
 ###Treasury Misuse
-Treasury Misuse occurs when funds from the Treasury are used for personal benefit rather than for the capital or the realm. This increases Unrest based on the amount taken.
+Treasury Misuse is triggered when funds from the Treasury are used for personal benefit rather than for the capital or the realm.
 
 ##U ((++U))
 
 ###Unpaid Upkeep
-Unpaid Upkeep occurs if Upkeep is neither fully covered by Coverage nor paid manually at the start of the month. This increases Unrest in Step 6 of the Council Session.
+Unpaid Upkeep is triggered if Upkeep is neither fully covered by Coverage nor paid manually at the start of the month.
 
 ###Unperformed Office Duties
-Unperformed Office Duties occur when an occupied office does not perform its duties during Step 2 of the Council Session. Each such office increases Unrest by 1 in Step 6.
+Unperformed Office Duties is triggered when an office does not perform its duties or is vacant.
 
 ###Unrest
-Unrest represents strain on the capital’s authority and institutions. It increases when governance fails and imposes cumulative penalties on checks made within the realm.
+Unrest represents strain on the capital’s authority and institutions. It increases when governance fails and imposes cumulative penalties on checks that rely on the capital’s institutions, population, or authority.
 
 ###Upkeep
 Upkeep is the monthly cost required to sustain the capital. It is based on Capital Level and must be fully covered by Coverage or paid manually each month.
